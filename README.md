@@ -40,16 +40,14 @@ What is ours, not the import's:
 - Respawns: Graardor 150 (wiki); followers 25, goblins 60, orks and spirituals 30 (inferred from the captures'
   Grid Master timings, about a third of an ordinary world's); sergeants 150 on their own (ours), or with Graardor.
 
-Stand-ins, awaiting measured values:
+Projectiles: every shooter launches from its centre (`projectile_origin`), and each projectile flies with the
+profile the captures show (heights, start cycle, end cycle per tile, slope, start distance; Graardor's slope drawn
+from 8 to 23 per rock, as live), its launch graphic at the captured height and delay. The hit lands in the flight's
+whole ticks, so Graardor's rock hurts two ticks after the throw at an adjacent target, as captured; for farther
+ones floor(end / 30) is inference, no capture measured it.
 
-- **Projectile flights and launch heights.** Each NPC projectile still flies on the engine's one arrow profile, and
-  launch graphics play at the engine's heights, until per-attack profiles land in the engine. The captures give the values to fill in then (start and end height, start cycle, end cycle per tile, slope, start
-  distance; launch heights 30 for Graardor's and Steelwill's, 0 for Grimspike's). Until then the 2004scape analogues
-  stand: an arrow for Grimspike's axe and the spiritual ranger, a spell for Steelwill, the closest fit for
-  Graardor's rock. A RuneLite recording on live OSRS that replaces any of them needs, per projectile: its spot anim
-  id, the shooter's tile and size, the target's tile, the start and end heights, the start and end cycles, the
-  slope and the start distance (all in MAP_PROJANIM), and for launch and impact graphics the id, height and delay
-  (the NPC's and player's spot anim masks).
+Still a stand-in:
+
 - **Sounds.** OSRS's old sound ids are the 435's: the captured sounds the 435 cache holds byte for byte play by
   id (the goblins' attack 469 for Strongstack, the hobgoblin and the goblins; the sergeants' death 471; the ogre's
   448; the orks' 648; the miss 227 for Graardor's rock and Steelwill; Earth Wave's 134, 135 and 227 for the
