@@ -14,10 +14,13 @@ const HOLE = objectId('gwd:hole')!;
 const ROPED_HOLE = objectId('gwd:hole_2')!;
 const ROPE_UP = objectId('gwd:rope')!;
 const ROPE = findItem('rs:rope')!.gameId;
-/** Where the hole stands on the 435's Trollheim (config/scenery-spawns/trollheim.json). */
-const HOLE_AT = { x: 2917, y: 3745, level: 0 };
+/**
+ * Where the hole stands on the 435's Trollheim (config/scenery-spawns/trollheim.json): at the foot of the mountain,
+ * nine tiles west of OSRS's, where the 2006 map still has rock and not the 2007 path to it.
+ */
+const HOLE_AT = { x: 2908, y: 3740, level: 0 };
 const LANDING = new Position(2882, 5311, 2);
-const TROLLHEIM = new Position(2917, 3746, 0);
+const TROLLHEIM = new Position(2907, 3740, 0);
 /** Kept in the save: the player tied a rope to the hole. */
 const ROPED = 'gwd:trollheim_hole_roped';
 const CLIMB_TICKS = 1;

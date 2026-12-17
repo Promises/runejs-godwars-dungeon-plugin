@@ -51,10 +51,11 @@ const followerDied: npcDeathActionHandler = ({ npc, killer }) => {
     showKillCount(killer);
 };
 
-/** Through a door on its tile: east of it is in, west is out, as both doors face. */
+/** Through a door that stands across an east-west way: to the tile on its other side. */
 const through = (player: Player, door: { x: number; y: number; level: number }): Position =>
     new Position(player.position.x < door.x ? door.x + 1 : door.x - 1, door.y, door.level);
 
+/** Graardor's room is east of his door. */
 const bossDoor: objectInteractionActionHandler = ({ player, object }) => {
     const goingIn = player.position.x < object.x;
     if (goingIn && killCount(player) < ENTRY_COST) {
@@ -68,8 +69,9 @@ const bossDoor: objectInteractionActionHandler = ({ player, object }) => {
     player.teleport(through(player, object));
 };
 
+/** The stronghold is west of its door; the main cavern, where the rope comes down, east. */
 const strongholdDoor: objectInteractionActionHandler = ({ player, object }) => {
-    const goingIn = player.position.x < object.x;
+    const goingIn = player.position.x > object.x;
     if (goingIn && (!player.inventory.has(HAMMER) || player.skills.strength.level < 70)) {
         player.sendMessage('You need a hammer and 70 Strength to bang this door open.');
         return;
