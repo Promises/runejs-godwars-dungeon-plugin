@@ -47,7 +47,8 @@
                     "projectile": {
                         "travel": "gwd:general_graardor_projectile"
                     },
-                    "impact": "gwd:general_graardor_impact"
+                    "impact": "gwd:general_graardor_impact",
+                    "impact_height": 0
                 }
             ]
         },
