@@ -39,16 +39,24 @@
                 },
                 {
                     "type": "ranged",
-                    "attack_range": 10,
-                    "area": 10,
                     "max_hit": 35,
                     "weight": 1,
                     "animation": "gwd:general_graardor_smash",
                     "projectile": {
+                        "launch": "gwd:general_graardor_spot",
                         "travel": "gwd:general_graardor_projectile"
                     },
-                    "impact": "gwd:general_graardor_impact",
-                    "impact_height": 0
+                    "attack_range": 1,
+                    "area": {
+                        "x": 2864,
+                        "y": 5351,
+                        "width": 14,
+                        "height": 23
+                    },
+                    "min_hit": 15,
+                    "hit_delay": 2,
+                    "impact": 160,
+                    "miss_impact": 85
                 }
             ]
         },
@@ -308,7 +316,11 @@
         ],
         "metadata": {
             "drop_rates": "Old School RuneScape today: oldschool.runescape.wiki/w/General_Graardor, read 2026-12-17 (the operator's choice). Left out, not in this game: frozen key piece, loop and tooth halves of key, brimstone key, elite clue, long and curved bone, the pet.",
-            "stats": "OSRS wiki pages, the 2007 game, read 2026-12-17; their 2025 elemental weaknesses left out. Animation and graphic ids by their Jagex names (RuneLite's game values)."
+            "stats": "OSRS wiki pages, the 2007 game, read 2026-12-17; their 2025 elemental weaknesses left out. Animation and graphic ids by their Jagex names (RuneLite's game values).",
+            "osrs": {
+                "id": 2215,
+                "name": "GODWARS_BANDOS_AVATAR"
+            }
         }
     },
     "gwd:sergeant_strongstack": {
@@ -352,7 +364,12 @@
                 "frequency": "always"
             }
         ],
-        "metadata": {}
+        "metadata": {
+            "osrs": {
+                "id": 2216,
+                "name": "GODWARS_SERGEANT_GOBLIN1"
+            }
+        }
     },
     "gwd:sergeant_steelwill": {
         "killable": true,
@@ -388,18 +405,17 @@
                     "type": "magic",
                     "attack_range": 10,
                     "max_hit": 15,
-                    "animation": "gwd:sergeant_attack",
+                    "animation": "gwd:sergeant_steelwill_attack",
                     "projectile": {
                         "launch": "gwd:sergeant_steelwill_launch",
                         "travel": "gwd:sergeant_steelwill_projectile"
-                    },
-                    "impact": "gwd:sergeant_steelwill_impact"
+                    }
                 }
             ],
             "aggression_radius": 15
         },
         "animations": {
-            "attack": "gwd:sergeant_attack",
+            "attack": "gwd:sergeant_steelwill_attack",
             "defend": "gwd:sergeant_block",
             "death": "gwd:sergeant_death"
         },
@@ -409,7 +425,12 @@
                 "frequency": "always"
             }
         ],
-        "metadata": {}
+        "metadata": {
+            "osrs": {
+                "id": 2217,
+                "name": "GODWARS_SERGEANT_GOBLIN2"
+            }
+        }
     },
     "gwd:sergeant_grimspike": {
         "killable": true,
@@ -440,12 +461,12 @@
             "type": "ranged",
             "aggressive": true,
             "max_range": 12,
-            "attack_range": 8,
+            "attack_range": 10,
             "attacks": [
                 {
                     "type": "ranged",
-                    "attack_range": 8,
-                    "animation": "gwd:sergeant_attack",
+                    "attack_range": 10,
+                    "animation": "gwd:sergeant_grimspike_attack",
                     "projectile": {
                         "launch": "gwd:sergeant_grimspike_launch",
                         "travel": "gwd:sergeant_grimspike_projectile"
@@ -455,7 +476,7 @@
             "aggression_radius": 15
         },
         "animations": {
-            "attack": "gwd:sergeant_attack",
+            "attack": "gwd:sergeant_grimspike_attack",
             "defend": "gwd:sergeant_block",
             "death": "gwd:sergeant_death"
         },
@@ -465,7 +486,12 @@
                 "frequency": "always"
             }
         ],
-        "metadata": {}
+        "metadata": {
+            "osrs": {
+                "id": 2218,
+                "name": "GODWARS_SERGEANT_GOBLIN3"
+            }
+        }
     },
     "gwd:ogre": {
         "killable": true,
@@ -508,7 +534,11 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2233,
+                "name": "GODWARS_ANCIENT_OGRE"
+            }
         }
     },
     "gwd:jogre": {
@@ -552,7 +582,11 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2234,
+                "name": "GODWARS_ANCIENT_JOGRE"
+            }
         }
     },
     "gwd:cyclops": {
@@ -596,7 +630,11 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2235,
+                "name": "GODWARS_ANCIENT_CYCLOPS"
+            }
         }
     },
     "gwd:cyclops_2": {
@@ -640,7 +678,11 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2236,
+                "name": "GODWARS_ANCIENT_CYCLOPS2"
+            }
         }
     },
     "gwd:hobgoblin": {
@@ -673,7 +715,7 @@
             "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
         },
         "animations": {
-            "attack": 163,
+            "attack": 164,
             "defend": 165,
             "death": 167
         },
@@ -684,12 +726,16 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2241,
+                "name": "GODWARS_ANCIENT_HOBGOBLIN"
+            }
         }
     },
     "gwd:spiritual_warrior": {
         "killable": true,
-        "respawn_time": 25,
+        "respawn_time": 30,
         "skills": {
             "hitpoints": 131,
             "attack": 116,
@@ -719,7 +765,7 @@
         "animations": {
             "attack": "gwd:ork_attack",
             "defend": "gwd:ork_block",
-            "death": "gwd:ork_death"
+            "death": "gwd:ancient_ork_death"
         },
         "drop_table": [
             {
@@ -728,12 +774,16 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2243,
+                "name": "GODWARS_SPIRITUAL_BANDOS_WARRIOR"
+            }
         }
     },
     "gwd:spiritual_ranger": {
         "killable": true,
-        "respawn_time": 25,
+        "respawn_time": 30,
         "skills": {
             "hitpoints": 131,
             "attack": 1,
@@ -776,7 +826,7 @@
         "animations": {
             "attack": "gwd:spiritual_ranger_attack",
             "defend": "gwd:ork_block",
-            "death": "gwd:ork_death"
+            "death": "gwd:ancient_ork_death"
         },
         "drop_table": [
             {
@@ -785,12 +835,16 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2242,
+                "name": "GODWARS_SPIRITUAL_BANDOS_RANGER"
+            }
         }
     },
     "gwd:spiritual_mage": {
         "killable": true,
-        "respawn_time": 25,
+        "respawn_time": 30,
         "skills": {
             "hitpoints": 106,
             "attack": 1,
@@ -823,14 +877,15 @@
                     "type": "magic",
                     "attack_range": 10,
                     "max_hit": 17,
-                    "animation": "gwd:spiritual_mage_attack"
+                    "animation": "gwd:spiritual_mage_attack",
+                    "spell": "rs:earth_wave"
                 }
             ]
         },
         "animations": {
             "attack": "gwd:spiritual_mage_attack",
             "defend": "gwd:ork_block",
-            "death": "gwd:ork_death"
+            "death": "gwd:ancient_ork_death"
         },
         "drop_table": [
             {
@@ -839,12 +894,16 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2244,
+                "name": "GODWARS_SPIRITUAL_BANDOS_MAGE"
+            }
         }
     },
     "gwd:ork": {
         "killable": true,
-        "respawn_time": 25,
+        "respawn_time": 30,
         "skills": {
             "hitpoints": 110,
             "attack": 100,
@@ -874,7 +933,7 @@
         "animations": {
             "attack": "gwd:ork_attack",
             "defend": "gwd:ork_block",
-            "death": "gwd:ork_death"
+            "death": "gwd:ancient_ork_death"
         },
         "drop_table": [
             {
@@ -883,12 +942,16 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2237,
+                "name": "GODWARS_ANCIENT_ORK1"
+            }
         }
     },
     "gwd:ork_2": {
         "killable": true,
-        "respawn_time": 25,
+        "respawn_time": 30,
         "skills": {
             "hitpoints": 110,
             "attack": 100,
@@ -918,7 +981,7 @@
         "animations": {
             "attack": "gwd:ork_attack",
             "defend": "gwd:ork_block",
-            "death": "gwd:ork_death"
+            "death": "gwd:ancient_ork_death"
         },
         "drop_table": [
             {
@@ -927,12 +990,16 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2238,
+                "name": "GODWARS_ANCIENT_ORK2"
+            }
         }
     },
     "gwd:ork_3": {
         "killable": true,
-        "respawn_time": 25,
+        "respawn_time": 30,
         "skills": {
             "hitpoints": 110,
             "attack": 100,
@@ -962,7 +1029,7 @@
         "animations": {
             "attack": "gwd:ork_attack",
             "defend": "gwd:ork_block",
-            "death": "gwd:ork_death"
+            "death": "gwd:ancient_ork_death"
         },
         "drop_table": [
             {
@@ -971,12 +1038,16 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2239,
+                "name": "GODWARS_ANCIENT_ORK3"
+            }
         }
     },
     "gwd:ork_4": {
         "killable": true,
-        "respawn_time": 25,
+        "respawn_time": 30,
         "skills": {
             "hitpoints": 110,
             "attack": 100,
@@ -1006,7 +1077,7 @@
         "animations": {
             "attack": "gwd:ork_attack",
             "defend": "gwd:ork_block",
-            "death": "gwd:ork_death"
+            "death": "gwd:ancient_ork_death"
         },
         "drop_table": [
             {
@@ -1015,7 +1086,11 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2240,
+                "name": "GODWARS_ANCIENT_ORK4"
+            }
         }
     },
     "gwd:goblin": {
@@ -1048,7 +1123,7 @@
             "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
         },
         "animations": {
-            "attack": "gwd:goblin_attack",
+            "attack": "gwd:goblin_armed_attack",
             "defend": "gwd:goblin_block",
             "death": "gwd:goblin_death"
         },
@@ -1059,7 +1134,11 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2245,
+                "name": "GODWARS_GOBLIN1"
+            }
         }
     },
     "gwd:goblin_2": {
@@ -1092,7 +1171,7 @@
             "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
         },
         "animations": {
-            "attack": "gwd:goblin_attack",
+            "attack": "gwd:goblin_armed_attack",
             "defend": "gwd:goblin_block",
             "death": "gwd:goblin_death"
         },
@@ -1103,7 +1182,11 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2246,
+                "name": "GODWARS_GOBLIN2"
+            }
         }
     },
     "gwd:goblin_3": {
@@ -1136,9 +1219,9 @@
             "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
         },
         "animations": {
-            "attack": "gwd:goblin_attack",
+            "attack": "gwd:goblin_armed_attack",
             "defend": "gwd:goblin_block",
-            "death": "gwd:goblin_death"
+            "death": "gwd:goblin_banner_death"
         },
         "drop_table": [
             {
@@ -1147,7 +1230,11 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2247,
+                "name": "GODWARS_GOBLIN3"
+            }
         }
     },
     "gwd:goblin_4": {
@@ -1191,7 +1278,11 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2248,
+                "name": "GODWARS_GOBLIN4"
+            }
         }
     },
     "gwd:goblin_5": {
@@ -1224,7 +1315,7 @@
             "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
         },
         "animations": {
-            "attack": "gwd:goblin_attack",
+            "attack": "gwd:goblin_armed_attack",
             "defend": "gwd:goblin_block",
             "death": "gwd:goblin_death"
         },
@@ -1235,7 +1326,11 @@
             }
         ],
         "metadata": {
-            "bandos_follower": true
+            "bandos_follower": true,
+            "osrs": {
+                "id": 2249,
+                "name": "GODWARS_GOBLIN5"
+            }
         }
     }
 }

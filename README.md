@@ -5,19 +5,51 @@ mods/gwd/selection.json --write`; `--check` proves the folder is what a re-impor
 source's SHA-256s and every key's source number. It needs the newer sequence format (`requires` in mod.json), so a
 server on the 435 format leaves it out.
 
+How the fights go comes from `research/GWD-RESEARCH.md` (rune-js-research, 2026-12-17): live OSRS packet captures
+from rsprox.net's database, with the OSRS wiki and other servers where no capture shows it. Its numbered list of
+where this mod differed is what the config and hooks now follow, except as noted below.
+
 What is ours, not the import's:
 
 - `config/npcs/bandos.json`, `config/items/bandos.json`: stats from the OSRS wiki's pages (the 2007 game), read
   2026-12-17, without their 2025 elemental weaknesses; Graardor's drop table at today's Old School rates (the
   operator's choice), its source in its metadata; items this game lacks left out of it.
-- Animation and graphic ids: by their Jagex names, as RuneLite's game values give them (`GODWARS_BANDOS_ATTACK` 7018,
-  `GODWARS_BANDOS_PROJ` 1202, `GODWARS_GOBLIN3_HANDAXE_PROJ` 1220, ...). The Bandos spiritual mage's graphics are not
-  among the named ones, so it casts without them.
+- Every NPC is matched by id, never by name: each config's `metadata.osrs` gives today's OSRS id and Jagex name
+  (from RuneLite's game values; build 26's 6458-6461 are 2215-2218, its 6462-6478 are 2233-2249, checked kind by
+  kind), which is how a capture or a wiki page finds it. Same-named NPCs (four orks, five goblins, two cyclopes) keep
+  their own models, animations and stats; nothing is shared between them by name.
+- Animation and graphic ids: the ones the captures show (Steelwill attacks with 7071, Grimspike with 7073, the
+  goblins with 6185, orks and spirituals die with 7031, the banner goblin with 7042, the hobgoblin attacks with 164),
+  keyed by their Jagex names as RuneLite's game values give them. The spiritual mage casts the game's Earth Wave.
+  The banner goblin (2247) was never seen attacking: its attack (6185, the other goblins') is ours.
+- Graardor's smash (captures): only with his target in melee range; a rock for every player in his room
+  (x 2864-2877, y 5351-5373); 15 to 35 on a hit; his ice (1203) on himself; on the player the wind wave's impact
+  (160) on a hit, the splash (85) on a miss; the hit two ticks after the throw. Steelwill's impact (1218) is never
+  sent live, so it is not imported.
 - `config/npc-spawns/bandos.json`: Graardor and his sergeants in his room, the followers in the stronghold, on tiles
   chosen from the map; the 2007 spawn list is not in the cache.
 - `config/scenery-spawns/trollheim.json`: the hole, nine tiles west of OSRS's, where the 435's Trollheim is still rock.
-- `hooks/`: the rope and the climb, the kill count (reset on leaving), Graardor's door at 40, the stronghold's hammer
-  door.
+- `hooks/`: the rope and the climb; the kill count (Graardor and his bodyguards count too; up to 4,000; reset on
+  leaving the dungeon, the operator's rule, kept through a logout inside it, as the wiki says); Graardor's door at 40
+  with the captured texts; his own kill count per player ("Your General Graardor kill count is: N."); his bodyguards
+  dead when he respawns back with him; his health and stats restored while his room is empty; the stronghold's
+  hammer door. The gong animation the live door plays (7214) is not in the build we import, so the door lets the
+  player through at once.
 - Graardor and his sergeants go for anyone in his room (an aggression radius of 15, ours); the whole dungeon is
   multi-way (`config/combat-areas`), as in OSRS.
-- Respawns the wiki does not give: 25 ticks for followers, 150 for the sergeants (Graardor's).
+- Respawns: Graardor 150 (wiki); followers 25, goblins 60, orks and spirituals 30 (inferred from captures, see the
+  research); sergeants 150 on their own (ours), or with Graardor.
+
+Stand-ins, awaiting measured values:
+
+- **Projectile flights and launch heights.** Each NPC projectile still flies on the engine's one arrow profile, and
+  launch graphics play at the engine's heights, until per-attack profiles land (rune-js-combat). The captures in the
+  research give the values to fill in then (start and end height, start cycle, end cycle per tile, slope, start
+  distance; launch heights 30 for Graardor's and Steelwill's, 0 for Grimspike's). Until then the 2004scape analogues
+  stand: an arrow for Grimspike's axe and the spiritual ranger, a spell for Steelwill, the closest fit for
+  Graardor's rock. A RuneLite recording on live OSRS that replaces any of them needs, per projectile: its spot anim
+  id, the shooter's tile and size, the target's tile, the start and end heights, the start and end cycles, the
+  slope and the start distance (all in MAP_PROJANIM), and for launch and impact graphics the id, height and delay
+  (the NPC's and player's spot anim masks).
+- **Sounds.** None are sent: the captures name every attack, death and impact sound, but they are OSRS synth ids
+  and this game has no mod kind for sound effects yet (MODS-PLAN M8).

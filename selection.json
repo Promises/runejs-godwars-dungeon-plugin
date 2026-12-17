@@ -1,8 +1,46 @@
 {
-    "squares": ["44_82", "44_83", "45_82", "45_83"],
-    "npcs": [6458, 6459, 6460, 6461, 6462, 6463, 6464, 6465, 6466, 6467, 6468, 6469, 6470, 6471, 6472, 6473, 6474, 6475, 6476, 6477, 6478],
-    "items": [11812, 11818, 11820, 11822, 11832, 11834, 11836],
-    "objects": [26417, 26418],
+    "squares": [
+        "44_82",
+        "44_83",
+        "45_82",
+        "45_83"
+    ],
+    "npcs": [
+        6458,
+        6459,
+        6460,
+        6461,
+        6462,
+        6463,
+        6464,
+        6465,
+        6466,
+        6467,
+        6468,
+        6469,
+        6470,
+        6471,
+        6472,
+        6473,
+        6474,
+        6475,
+        6476,
+        6477,
+        6478
+    ],
+    "items": [
+        11812,
+        11818,
+        11820,
+        11822,
+        11832,
+        11834,
+        11836
+    ],
+    "objects": [
+        26417,
+        26418
+    ],
     "sequences": {
         "general_graardor_attack": 7018,
         "general_graardor_block": 7019,
@@ -12,7 +50,6 @@
         "sergeant_block": 6155,
         "sergeant_death": 6156,
         "ork_attack": 4320,
-        "ork_death": 4321,
         "ork_block": 4322,
         "ogre_attack": 359,
         "ogre_block": 360,
@@ -28,21 +65,24 @@
         "hobgoblin_death": 167,
         "goblin_death": 6182,
         "goblin_block": 6183,
-        "goblin_attack": 6184,
         "goblin_spear_attack": 6188,
         "goblin_spear_block": 6189,
         "goblin_spear_death": 6190,
         "spiritual_ranger_attack": 6972,
-        "spiritual_mage_attack": 6982
+        "spiritual_mage_attack": 6982,
+        "sergeant_steelwill_attack": 7071,
+        "sergeant_grimspike_attack": 7073,
+        "goblin_armed_attack": 6185,
+        "ancient_ork_death": 7031,
+        "goblin_banner_death": 7042
     },
     "spotanims": {
         "general_graardor_projectile": 1202,
-        "general_graardor_impact": 1203,
         "sergeant_steelwill_launch": 1216,
         "sergeant_steelwill_projectile": 1217,
-        "sergeant_steelwill_impact": 1218,
         "sergeant_grimspike_launch": 1219,
         "sergeant_grimspike_projectile": 1220,
-        "spiritual_ranger_projectile": 1197
+        "spiritual_ranger_projectile": 1197,
+        "general_graardor_spot": 1203
     }
 }

@@ -2,19 +2,26 @@ import type { areaEnterActionHandler } from '@engine/action/pipe/area-enter.acti
 import type { areaLeaveActionHandler } from '@engine/action/pipe/area-leave.action';
 import type { npcDeathActionHandler } from '@engine/action/pipe/npc-death.action';
 import type { objectInteractionActionHandler } from '@engine/action/pipe/object-interaction.action';
+import type { playerInitActionHandler } from '@engine/action/pipe/player-init.action';
 import { findItem, findNpc, objectId } from '@engine/config/config-handler';
 import type { Player } from '@engine/world/actor/player/player';
 import { isPlayer } from '@engine/world/actor/util';
 import { Position } from '@engine/world/position';
 
 /**
- * Bandos kill count (MODS-PLAN.md section 6, the operator's 2007 rules): each Bandos follower a player kills adds one,
- * shown on the game view while they are in the dungeon; leaving the dungeon, or logging out, resets it. Graardor's
- * door takes 40 of it to go in, and lets anyone out. The stronghold's door is banged open with a hammer by a player
- * of 70 Strength.
+ * Bandos kill count (MODS-PLAN.md section 6, the operator's rules; GWD-RESEARCH.md for the game's): each Bandos
+ * follower a player kills adds one, and Graardor and his bodyguards too, up to 4,000, shown on the game view while
+ * they are in the dungeon. Leaving the dungeon resets it; logging out inside keeps it. Graardor's door takes 40 of it
+ * to go in, and lets anyone out; each of his deaths adds to the killer's own General Graardor kill count. The
+ * stronghold's door is banged open with a hammer by a player of 70 Strength.
  */
 const DUNGEON = { x: 2816, y: 5248, w: 128, h: 128 };
 const KILL_COUNT = 'gwd:bandos_kill_count';
+const GRAARDOR = 'gwd:general_graardor';
+const GRAARDOR_KILLS = 'gwd:general_graardor_kills';
+/** Graardor and his bodyguards count as followers do. */
+const BOSSES = new Set([GRAARDOR, 'gwd:sergeant_strongstack', 'gwd:sergeant_steelwill', 'gwd:sergeant_grimspike']);
+const MAX_KILL_COUNT = 4000;
 const BOSS_DOOR = objectId('gwd:big_door_3')!;
 const STRONGHOLD_DOOR = objectId('gwd:big_door_2')!;
 const HAMMER = findItem('rs:hammer')!.gameId;
@@ -24,13 +31,25 @@ const OVERLAY = 24;
 const OVERLAY_TEXT = 0;
 const OVERLAY_HEADS = [1, 2, 3, 4, 5, 6];
 
-const killCount = (player: Player): number => (player.metadata[KILL_COUNT] as number | undefined) ?? 0;
+// Saved with the player: a logout inside the dungeon keeps it
+const killCount = (player: Player): number => (player.savedMetadata[KILL_COUNT] as number | undefined) ?? 0;
+
+const setKillCount = (player: Player, count: number): void => {
+    if (count > 0) {
+        player.savedMetadata[KILL_COUNT] = Math.min(count, MAX_KILL_COUNT);
+    } else {
+        delete player.savedMetadata[KILL_COUNT];
+    }
+};
+
+const inDungeon = (at: Position): boolean =>
+    at.x >= DUNGEON.x && at.x < DUNGEON.x + DUNGEON.w && at.y >= DUNGEON.y && at.y < DUNGEON.y + DUNGEON.h;
 
 const showKillCount = (player: Player): void => {
     player.outgoingPackets.updateWidgetString(OVERLAY, OVERLAY_TEXT, `Bandos kill count: ${killCount(player)}`);
 };
 
-const enter: areaEnterActionHandler = ({ player }) => {
+const showOverlay = (player: Player): void => {
     player.interfaceState.openScreenOverlayWidget(OVERLAY);
     for (const head of OVERLAY_HEADS) {
         player.outgoingPackets.toggleWidgetVisibility(OVERLAY, head, true);
@@ -38,17 +57,31 @@ const enter: areaEnterActionHandler = ({ player }) => {
     showKillCount(player);
 };
 
+const enter: areaEnterActionHandler = ({ player }) => showOverlay(player);
+
+/** Logging in is not a step into the dungeon: one who logged out inside gets their count back on screen. */
+const loggedIn: playerInitActionHandler = ({ player }) => {
+    if (inDungeon(player.position)) {
+        showOverlay(player);
+    }
+};
+
 const leave: areaLeaveActionHandler = ({ player }) => {
-    player.metadata[KILL_COUNT] = 0;
+    setKillCount(player, 0);
     player.interfaceState.closeScreenOverlayWidget();
 };
 
 const followerDied: npcDeathActionHandler = ({ npc, killer }) => {
-    if (!killer || !isPlayer(killer) || !findNpc(npc.key)?.metadata?.bandos_follower) {
+    if (!killer || !isPlayer(killer) || !(BOSSES.has(npc.key) || findNpc(npc.key)?.metadata?.bandos_follower)) {
         return;
     }
-    killer.metadata[KILL_COUNT] = killCount(killer) + 1;
+    setKillCount(killer, killCount(killer) + 1);
     showKillCount(killer);
+    if (npc.key === GRAARDOR) {
+        const kills = ((killer.savedMetadata[GRAARDOR_KILLS] as number | undefined) ?? 0) + 1;
+        killer.savedMetadata[GRAARDOR_KILLS] = kills;
+        killer.sendMessage(`Your General Graardor kill count is: ${kills}.`);
+    }
 };
 
 /** Through a door that stands across an east-west way: to the tile on its other side. */
@@ -59,12 +92,15 @@ const through = (player: Player, door: { x: number; y: number; level: number }):
 const bossDoor: objectInteractionActionHandler = ({ player, object }) => {
     const goingIn = player.position.x < object.x;
     if (goingIn && killCount(player) < ENTRY_COST) {
-        player.sendMessage(`You need ${ENTRY_COST} Bandos kill count to go in. You have ${killCount(player)}.`);
+        player.sendMessage(
+            `This door is locked by the power of Bandos! You will need to collect the essence of at least ${ENTRY_COST} of his followers before the door will open.`,
+        );
         return;
     }
     if (goingIn) {
-        player.metadata[KILL_COUNT] = killCount(player) - ENTRY_COST;
+        setKillCount(player, killCount(player) - ENTRY_COST);
         showKillCount(player);
+        player.sendMessage(`The door devours the life-force of ${ENTRY_COST} followers of Bandos that you have slain.`);
     }
     player.teleport(through(player, object));
 };
@@ -83,6 +119,7 @@ export default {
     pluginId: 'gwd:kill_count',
     hooks: [
         { type: 'area_enter', areas: DUNGEON, handler: enter },
+        { type: 'player_init', handler: loggedIn },
         { type: 'area_leave', areas: DUNGEON, handler: leave },
         { type: 'npc_death', handler: followerDied },
         { type: 'object_interaction', objectIds: BOSS_DOOR, options: 'open', walkTo: true, handler: bossDoor },
