@@ -14,6 +14,48 @@
             }
         }
     },
+    "gwd:godsword_shard_1": {
+        "cache": {
+            "name": "Godsword shard 1",
+            "value": 250000,
+            "members": true,
+            "model": {
+                "inventory": "gwd:godsword_shard_1",
+                "zoom": 984,
+                "rotation_x": 549,
+                "rotation_y": 249,
+                "offset_x": 3,
+                "offset_y": 1
+            }
+        }
+    },
+    "gwd:godsword_shard_2": {
+        "cache": {
+            "name": "Godsword shard 2",
+            "value": 250000,
+            "members": true,
+            "model": {
+                "inventory": "gwd:godsword_shard_2",
+                "zoom": 984,
+                "rotation_x": 675,
+                "rotation_y": 249
+            }
+        }
+    },
+    "gwd:godsword_shard_3": {
+        "cache": {
+            "name": "Godsword shard 3",
+            "value": 250000,
+            "members": true,
+            "model": {
+                "inventory": "gwd:godsword_shard_3",
+                "zoom": 984,
+                "rotation_x": 612,
+                "rotation_y": 207,
+                "offset_x": 7
+            }
+        }
+    },
     "gwd:bandos_chestplate": {
         "cache": {
             "name": "Bandos chestplate",

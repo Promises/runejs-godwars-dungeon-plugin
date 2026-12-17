@@ -1,0 +1,126 @@
+{
+    "gwd:bandos_chestplate": {
+        "examine": "A sturdy chestplate.",
+        "tradable": true,
+        "weight": 12,
+        "equippable": true,
+        "groups": ["equipment", "torso", "platebody"],
+        "equipment_data": {
+            "equipment_slot": "torso",
+            "requirements": {
+                "skills": {
+                    "defence": 65
+                }
+            },
+            "offensive_bonuses": {
+                "stab": 0,
+                "slash": 0,
+                "crush": 0,
+                "magic": -15,
+                "ranged": -10
+            },
+            "defensive_bonuses": {
+                "stab": 98,
+                "slash": 93,
+                "crush": 105,
+                "magic": -6,
+                "ranged": 133
+            },
+            "skill_bonuses": {
+                "strength": 4,
+                "prayer": 1,
+                "ranged_strength": 0,
+                "magic_damage": 0
+            },
+            "equipment_type": "full_top"
+        }
+    },
+    "gwd:bandos_tassets": {
+        "examine": "A sturdy pair of tassets.",
+        "tradable": true,
+        "weight": 8,
+        "equippable": true,
+        "groups": ["equipment", "legs"],
+        "equipment_data": {
+            "equipment_slot": "legs",
+            "requirements": {
+                "skills": {
+                    "defence": 65
+                }
+            },
+            "offensive_bonuses": {
+                "stab": 0,
+                "slash": 0,
+                "crush": 0,
+                "magic": -21,
+                "ranged": -7
+            },
+            "defensive_bonuses": {
+                "stab": 71,
+                "slash": 63,
+                "crush": 66,
+                "magic": -4,
+                "ranged": 93
+            },
+            "skill_bonuses": {
+                "strength": 2,
+                "prayer": 1,
+                "ranged_strength": 0,
+                "magic_damage": 0
+            }
+        }
+    },
+    "gwd:bandos_boots": {
+        "examine": "Some sturdy boots.",
+        "tradable": true,
+        "weight": 6,
+        "equippable": true,
+        "groups": ["equipment", "feet"],
+        "equipment_data": {
+            "equipment_slot": "feet",
+            "requirements": {
+                "skills": {
+                    "defence": 65
+                }
+            },
+            "offensive_bonuses": {
+                "stab": 0,
+                "slash": 0,
+                "crush": 0,
+                "magic": -5,
+                "ranged": -3
+            },
+            "defensive_bonuses": {
+                "stab": 17,
+                "slash": 18,
+                "crush": 19,
+                "magic": 0,
+                "ranged": 15
+            },
+            "skill_bonuses": {
+                "strength": 0,
+                "prayer": 1,
+                "ranged_strength": 0,
+                "magic_damage": 0
+            }
+        }
+    },
+    "gwd:bandos_hilt": {
+        "examine": "Brimming with potential.",
+        "tradable": true,
+        "weight": 2.5
+    },
+    "gwd:godsword_shard_1": {
+        "examine": "A part of the Godsword blade.",
+        "tradable": true,
+        "weight": 2.5
+    },
+    "gwd:godsword_shard_2": {
+        "tradable": true,
+        "weight": 2.5
+    },
+    "gwd:godsword_shard_3": {
+        "tradable": true,
+        "weight": 2.5
+    }
+}

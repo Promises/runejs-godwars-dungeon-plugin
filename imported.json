@@ -36,10 +36,46 @@
         ],
         "items": [
             11812,
+            11818,
+            11820,
+            11822,
             11832,
             11834,
             11836
-        ]
+        ],
+        "objects": [
+            26417,
+            26418
+        ],
+        "sequences": {
+            "general_graardor_attack": 7018,
+            "general_graardor_block": 7019,
+            "general_graardor_death": 7020,
+            "general_graardor_smash": 7021,
+            "sergeant_attack": 6154,
+            "sergeant_block": 6155,
+            "sergeant_death": 6156,
+            "sergeant_steelwill_cast": 7071,
+            "sergeant_grimspike_shot": 7073,
+            "ork_attack": 4320,
+            "ork_death": 4321,
+            "ork_block": 4322,
+            "ogre_attack": 359,
+            "ogre_block": 360,
+            "ogre_death": 361,
+            "jogre_block": 2933,
+            "jogre_attack": 2937,
+            "jogre_death": 2938,
+            "cyclops_death": 6369,
+            "cyclops_attack": 6370,
+            "cyclops_block": 6371,
+            "hobgoblin_attack": 163,
+            "hobgoblin_block": 164,
+            "hobgoblin_death": 167,
+            "goblin_death": 6182,
+            "goblin_attack": 6184,
+            "goblin_block": 6189
+        }
     },
     "imported": {
         "npcs": {
@@ -239,6 +275,8 @@
             "gwd:object_26456": 26456,
             "gwd:big_door_5": 26505,
             "gwd:ice_bridge": 26518,
+            "gwd:hole": 26417,
+            "gwd:hole_2": 26418,
             "gwd:rope_3": 26369,
             "gwd:rope_4": 26374,
             "gwd:rock": 26373,
@@ -248,6 +286,9 @@
         },
         "items": {
             "gwd:bandos_hilt": 11812,
+            "gwd:godsword_shard_1": 11818,
+            "gwd:godsword_shard_2": 11820,
+            "gwd:godsword_shard_3": 11822,
             "gwd:bandos_chestplate": 11832,
             "gwd:bandos_tassets": 11834,
             "gwd:bandos_boots": 11836
@@ -459,7 +500,12 @@
             "gwd:goblin_3_7": 28176,
             "gwd:goblin_4_2": 24507,
             "gwd:goblin_5_2": 24502,
+            "gwd:hole": 27763,
+            "gwd:hole_2": 27748,
             "gwd:bandos_hilt": 28073,
+            "gwd:godsword_shard_1": 28069,
+            "gwd:godsword_shard_2": 28051,
+            "gwd:godsword_shard_3": 28054,
             "gwd:bandos_chestplate": 28042,
             "gwd:bandos_chestplate_2": 27636,
             "gwd:bandos_chestplate_3": 27630,
@@ -476,6 +522,24 @@
             "gwd:rock_2": 27838
         },
         "sequences": {
+            "gwd:cyclops_attack": 6370,
+            "gwd:cyclops_block": 6371,
+            "gwd:cyclops_death": 6369,
+            "gwd:general_graardor_attack": 7018,
+            "gwd:general_graardor_block": 7019,
+            "gwd:general_graardor_death": 7020,
+            "gwd:general_graardor_smash": 7021,
+            "gwd:goblin_attack": 6184,
+            "gwd:goblin_block": 6189,
+            "gwd:goblin_death": 6182,
+            "gwd:ork_attack": 4320,
+            "gwd:ork_block": 4322,
+            "gwd:ork_death": 4321,
+            "gwd:sergeant_attack": 6154,
+            "gwd:sergeant_block": 6155,
+            "gwd:sergeant_death": 6156,
+            "gwd:sergeant_grimspike_shot": 7073,
+            "gwd:sergeant_steelwill_cast": 7071,
             "gwd:pillar_idle": 6069,
             "gwd:large_geyser_idle": 5771,
             "gwd:snowfall_idle": 7001,
@@ -494,25 +558,26 @@
             "gwd:goblin_4_walk": 6187
         },
         "frames": {
+            "gwd:cyclops_attack": 1211,
+            "gwd:general_graardor_stand": 1124,
+            "gwd:goblin_stand": 1576,
+            "gwd:sergeant_strongstack_stand": 1575,
             "gwd:pillar_idle": 1531,
             "gwd:large_geyser_idle": 1485,
             "gwd:snowfall_idle": 1753,
             "gwd:waterfall_idle": 1746,
             "gwd:big_hole_idle": 1747,
-            "gwd:general_graardor_stand": 1124,
-            "gwd:sergeant_strongstack_stand": 1575,
-            "gwd:goblin_stand": 1576,
             "gwd:goblin_3_stand": 1578
         },
         "framemaps": {
+            "gwd:general_graardor_stand": 1003,
+            "gwd:goblin_stand": 1415,
+            "gwd:sergeant_strongstack_stand": 1414,
             "gwd:pillar_idle": 1374,
             "gwd:large_geyser_idle": 1333,
             "gwd:snowfall_idle": 1572,
             "gwd:waterfall_idle": 1565,
-            "gwd:big_hole_idle": 1566,
-            "gwd:general_graardor_stand": 1003,
-            "gwd:sergeant_strongstack_stand": 1414,
-            "gwd:goblin_stand": 1415
+            "gwd:big_hole_idle": 1566
         },
         "varbits": {
             "gwd:object_26371": 3967,
@@ -548,11 +613,20 @@
         ],
         "sequences": [
             162,
+            163,
+            164,
             166,
+            167,
             357,
             358,
+            359,
+            360,
+            361,
             2931,
             2932,
+            2933,
+            2937,
+            2938,
             4318,
             4319,
             4649,
@@ -560,6 +634,9 @@
         ],
         "frames": [
             146
+        ],
+        "framemaps": [
+            1081
         ]
     },
     "dropped": {
@@ -735,6 +812,12 @@
             27
         ],
         "objects:big_door_5": [
+            27
+        ],
+        "objects:hole": [
+            27
+        ],
+        "objects:hole_2": [
             27
         ]
     }

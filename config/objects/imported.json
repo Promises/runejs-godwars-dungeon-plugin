@@ -2381,6 +2381,46 @@
             "shadow": false
         }
     },
+    "gwd:hole": {
+        "cache": {
+            "name": "Hole",
+            "models": [
+                "gwd:hole"
+            ],
+            "size_x": 4,
+            "size_y": 4,
+            "blocks": false,
+            "interactive": 1,
+            "non_flat_shading": true,
+            "options": [
+                "Tie-rope",
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:hole_2": {
+        "cache": {
+            "name": "Hole",
+            "models": [
+                "gwd:hole_2"
+            ],
+            "size_x": 4,
+            "size_y": 4,
+            "blocks": false,
+            "interactive": 1,
+            "non_flat_shading": true,
+            "options": [
+                "Climb-down",
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    },
     "gwd:rope_3": {
         "cache": {
             "name": "Rope",

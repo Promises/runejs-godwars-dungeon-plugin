@@ -1,5 +1,35 @@
 {
     "squares": ["44_82", "44_83", "45_82", "45_83"],
     "npcs": [6458, 6459, 6460, 6461, 6462, 6463, 6464, 6465, 6466, 6467, 6468, 6469, 6470, 6471, 6472, 6473, 6474, 6475, 6476, 6477, 6478],
-    "items": [11812, 11832, 11834, 11836]
+    "items": [11812, 11818, 11820, 11822, 11832, 11834, 11836],
+    "objects": [26417, 26418],
+    "sequences": {
+        "general_graardor_attack": 7018,
+        "general_graardor_block": 7019,
+        "general_graardor_death": 7020,
+        "general_graardor_smash": 7021,
+        "sergeant_attack": 6154,
+        "sergeant_block": 6155,
+        "sergeant_death": 6156,
+        "sergeant_steelwill_cast": 7071,
+        "sergeant_grimspike_shot": 7073,
+        "ork_attack": 4320,
+        "ork_death": 4321,
+        "ork_block": 4322,
+        "ogre_attack": 359,
+        "ogre_block": 360,
+        "ogre_death": 361,
+        "jogre_block": 2933,
+        "jogre_attack": 2937,
+        "jogre_death": 2938,
+        "cyclops_death": 6369,
+        "cyclops_attack": 6370,
+        "cyclops_block": 6371,
+        "hobgoblin_attack": 163,
+        "hobgoblin_block": 164,
+        "hobgoblin_death": 167,
+        "goblin_death": 6182,
+        "goblin_attack": 6184,
+        "goblin_block": 6189
+    }
 }

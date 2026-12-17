@@ -5,7 +5,7 @@
     "author": "promises",
     "includes": {
         "configs": true,
-        "hooks": false,
+        "hooks": true,
         "cache": true
     },
     "requires": {

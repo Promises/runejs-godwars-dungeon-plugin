@@ -1,0 +1,170 @@
+[
+    {
+        "npc": "gwd:general_graardor",
+        "spawn_x": 2868,
+        "spawn_y": 5360,
+        "spawn_level": 2,
+        "movement_radius": 4,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:sergeant_strongstack",
+        "spawn_x": 2866,
+        "spawn_y": 5357,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:sergeant_steelwill",
+        "spawn_x": 2873,
+        "spawn_y": 5356,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:sergeant_grimspike",
+        "spawn_x": 2867,
+        "spawn_y": 5366,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:ogre",
+        "spawn_x": 2856,
+        "spawn_y": 5327,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:jogre",
+        "spawn_x": 2860,
+        "spawn_y": 5327,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:cyclops",
+        "spawn_x": 2864,
+        "spawn_y": 5330,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:cyclops_2",
+        "spawn_x": 2867,
+        "spawn_y": 5328,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:ork",
+        "spawn_x": 2854,
+        "spawn_y": 5335,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:ork_2",
+        "spawn_x": 2858,
+        "spawn_y": 5336,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:ork_3",
+        "spawn_x": 2862,
+        "spawn_y": 5333,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:ork_4",
+        "spawn_x": 2866,
+        "spawn_y": 5333,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:hobgoblin",
+        "spawn_x": 2857,
+        "spawn_y": 5330,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:spiritual_warrior",
+        "spawn_x": 2865,
+        "spawn_y": 5340,
+        "spawn_level": 2,
+        "movement_radius": 2,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:spiritual_ranger",
+        "spawn_x": 2861,
+        "spawn_y": 5340,
+        "spawn_level": 2,
+        "movement_radius": 2,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:spiritual_mage",
+        "spawn_x": 2866,
+        "spawn_y": 5341,
+        "spawn_level": 2,
+        "movement_radius": 2,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:goblin",
+        "spawn_x": 2855,
+        "spawn_y": 5325,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:goblin_2",
+        "spawn_x": 2860,
+        "spawn_y": 5325,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:goblin_3",
+        "spawn_x": 2865,
+        "spawn_y": 5325,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:goblin_4",
+        "spawn_x": 2868,
+        "spawn_y": 5326,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    },
+    {
+        "npc": "gwd:goblin_5",
+        "spawn_x": 2858,
+        "spawn_y": 5329,
+        "spawn_level": 2,
+        "movement_radius": 3,
+        "face": "SOUTH"
+    }
+]
