@@ -1,0 +1,14 @@
+{
+    "namespace": "gwd",
+    "description": "God Wars Dungeon, from OSRS build 26 (OpenRS2 cache 352): its four squares, General Graardor, his bodyguards and the Bandos followers, and the Bandos armour",
+    "version": "0.1.0",
+    "author": "promises",
+    "includes": {
+        "configs": true,
+        "hooks": false,
+        "cache": true
+    },
+    "requires": {
+        "sequence_format": "newer"
+    }
+}

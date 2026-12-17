@@ -1,0 +1,730 @@
+{
+    "gwd:general_graardor": {
+        "cache": {
+            "name": "General Graardor",
+            "models": [
+                "gwd:general_graardor",
+                "gwd:general_graardor_2"
+            ],
+            "size": 4,
+            "combat_level": 624,
+            "animations": {
+                "stand": "gwd:general_graardor_stand",
+                "walk": "gwd:general_graardor_walk"
+            },
+            "options": [
+                null,
+                "Fight",
+                null,
+                null,
+                null
+            ],
+            "scale_x": 110,
+            "scale_y": 110,
+            "render_priority": true
+        }
+    },
+    "gwd:sergeant_strongstack": {
+        "cache": {
+            "name": "Sergeant Strongstack",
+            "models": [
+                "gwd:sergeant_strongstack",
+                "gwd:sergeant_strongstack_2"
+            ],
+            "combat_level": 141,
+            "animations": {
+                "stand": "gwd:sergeant_strongstack_stand",
+                "walk": "gwd:sergeant_strongstack_walk"
+            },
+            "options": [
+                null,
+                "Fight",
+                null,
+                null,
+                null
+            ],
+            "ambient": 20
+        }
+    },
+    "gwd:sergeant_steelwill": {
+        "cache": {
+            "name": "Sergeant Steelwill",
+            "models": [
+                "gwd:sergeant_steelwill",
+                "gwd:sergeant_steelwill_2"
+            ],
+            "combat_level": 142,
+            "animations": {
+                "stand": "gwd:sergeant_strongstack_stand",
+                "walk": "gwd:sergeant_strongstack_walk"
+            },
+            "options": [
+                null,
+                "Fight",
+                null,
+                null,
+                null
+            ],
+            "ambient": 20
+        }
+    },
+    "gwd:sergeant_grimspike": {
+        "cache": {
+            "name": "Sergeant Grimspike",
+            "models": [
+                "gwd:sergeant_grimspike"
+            ],
+            "combat_level": 142,
+            "animations": {
+                "stand": "gwd:sergeant_strongstack_stand",
+                "walk": "gwd:sergeant_strongstack_walk"
+            },
+            "options": [
+                null,
+                "Fight",
+                null,
+                null,
+                null
+            ],
+            "ambient": 20
+        }
+    },
+    "gwd:ogre": {
+        "cache": {
+            "name": "Ogre",
+            "models": [
+                "gwd:ogre",
+                "gwd:ogre_2"
+            ],
+            "size": 2,
+            "combat_level": 58,
+            "animations": {
+                "stand": 357,
+                "walk": 358
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "colours": [
+                [
+                    6482,
+                    5435
+                ],
+                [
+                    6478,
+                    6453
+                ],
+                [
+                    6474,
+                    6449
+                ]
+            ],
+            "render_priority": true
+        }
+    },
+    "gwd:jogre": {
+        "cache": {
+            "name": "Jogre",
+            "models": [
+                10282,
+                10280,
+                10281
+            ],
+            "size": 2,
+            "combat_level": 58,
+            "animations": {
+                "stand": 2931,
+                "walk": 2932
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "colours": [
+                [
+                    4550,
+                    14236
+                ],
+                [
+                    39145,
+                    16916
+                ],
+                [
+                    9649,
+                    14236
+                ]
+            ],
+            "render_priority": true
+        }
+    },
+    "gwd:cyclops": {
+        "cache": {
+            "name": "Cyclops",
+            "models": [
+                "gwd:cyclops",
+                "gwd:cyclops_2",
+                "gwd:cyclops_3",
+                "gwd:cyclops_4",
+                17460
+            ],
+            "size": 2,
+            "combat_level": 81,
+            "animations": {
+                "stand": 4650,
+                "walk": 4649
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "colours": [
+                [
+                    10324,
+                    21596
+                ],
+                [
+                    10314,
+                    21584
+                ],
+                [
+                    10310,
+                    21580
+                ],
+                [
+                    10306,
+                    21576
+                ],
+                [
+                    10301,
+                    21555
+                ],
+                [
+                    6554,
+                    5532
+                ]
+            ],
+            "render_priority": true
+        }
+    },
+    "gwd:cyclops_2": {
+        "cache": {
+            "name": "Cyclops",
+            "models": [
+                "gwd:cyclops_2_2",
+                "gwd:cyclops_2_3",
+                "gwd:cyclops_3",
+                "gwd:cyclops_4",
+                17460
+            ],
+            "size": 2,
+            "combat_level": 81,
+            "animations": {
+                "stand": 4650,
+                "walk": 4649
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "render_priority": true
+        }
+    },
+    "gwd:ork": {
+        "cache": {
+            "name": "Ork",
+            "models": [
+                "gwd:ork",
+                "gwd:ork_2",
+                "gwd:ork_3"
+            ],
+            "size": 1,
+            "combat_level": 107,
+            "animations": {
+                "stand": 4318,
+                "walk": 4319
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "render_priority": true
+        }
+    },
+    "gwd:ork_2": {
+        "cache": {
+            "name": "Ork",
+            "models": [
+                "gwd:ork_2_2",
+                "gwd:ork_2_3",
+                "gwd:ork_3"
+            ],
+            "size": 1,
+            "combat_level": 107,
+            "animations": {
+                "stand": 4318,
+                "walk": 4319
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "render_priority": true
+        }
+    },
+    "gwd:ork_3": {
+        "cache": {
+            "name": "Ork",
+            "models": [
+                "gwd:ork",
+                "gwd:ork_2_3",
+                "gwd:ork_3"
+            ],
+            "size": 1,
+            "combat_level": 107,
+            "animations": {
+                "stand": 4318,
+                "walk": 4319
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "colours": [
+                [
+                    10520,
+                    7322
+                ],
+                [
+                    10644,
+                    7446
+                ],
+                [
+                    10892,
+                    7566
+                ],
+                [
+                    10301,
+                    8406
+                ],
+                [
+                    10297,
+                    7378
+                ],
+                [
+                    10289,
+                    8398
+                ]
+            ],
+            "render_priority": true
+        }
+    },
+    "gwd:ork_4": {
+        "cache": {
+            "name": "Ork",
+            "models": [
+                "gwd:ork_2_2",
+                "gwd:ork_2",
+                "gwd:ork_3"
+            ],
+            "size": 1,
+            "combat_level": 107,
+            "animations": {
+                "stand": 4318,
+                "walk": 4319
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "colours": [
+                [
+                    10520,
+                    10508
+                ],
+                [
+                    10644,
+                    10760
+                ],
+                [
+                    10892,
+                    17284
+                ]
+            ],
+            "render_priority": true
+        }
+    },
+    "gwd:hobgoblin": {
+        "cache": {
+            "name": "Hobgoblin",
+            "models": [
+                10334
+            ],
+            "size": 1,
+            "combat_level": 47,
+            "animations": {
+                "stand": 166,
+                "walk": 162
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "colours": [
+                [
+                    5549,
+                    7335
+                ],
+                [
+                    5673,
+                    7331
+                ],
+                [
+                    5793,
+                    7326
+                ],
+                [
+                    7731,
+                    57
+                ],
+                [
+                    3982,
+                    22406
+                ],
+                [
+                    3858,
+                    25478
+                ]
+            ],
+            "scale_x": 140,
+            "scale_y": 140,
+            "render_priority": true
+        }
+    },
+    "gwd:spiritual_ranger": {
+        "cache": {
+            "name": "Spiritual ranger",
+            "models": [
+                "gwd:spiritual_ranger",
+                "gwd:spiritual_ranger_2",
+                16317,
+                "gwd:ork_3"
+            ],
+            "size": 1,
+            "combat_level": 115,
+            "animations": {
+                "stand": 4318,
+                "walk": 4319
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "render_priority": true
+        }
+    },
+    "gwd:spiritual_warrior": {
+        "cache": {
+            "name": "Spiritual warrior",
+            "models": [
+                "gwd:spiritual_warrior",
+                "gwd:ork_3"
+            ],
+            "size": 1,
+            "combat_level": 134,
+            "animations": {
+                "stand": 4318,
+                "walk": 4319
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "render_priority": true
+        }
+    },
+    "gwd:spiritual_mage": {
+        "cache": {
+            "name": "Spiritual mage",
+            "models": [
+                "gwd:spiritual_mage",
+                "gwd:ork_3"
+            ],
+            "size": 1,
+            "combat_level": 121,
+            "animations": {
+                "stand": 4318,
+                "walk": 4319
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "render_priority": true
+        }
+    },
+    "gwd:goblin": {
+        "cache": {
+            "name": "Goblin",
+            "models": [
+                "gwd:goblin",
+                "gwd:goblin_2",
+                "gwd:goblin_3",
+                "gwd:goblin_4",
+                "gwd:goblin_5",
+                "gwd:goblin_6",
+                "gwd:goblin_7"
+            ],
+            "combat_level": 17,
+            "animations": {
+                "stand": "gwd:goblin_stand",
+                "walk": "gwd:goblin_walk"
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "ambient": 20,
+            "render_priority": true
+        }
+    },
+    "gwd:goblin_2": {
+        "cache": {
+            "name": "Goblin",
+            "models": [
+                "gwd:goblin_2_2",
+                "gwd:goblin_2_3",
+                "gwd:goblin_2_4",
+                "gwd:goblin_4",
+                "gwd:goblin_5",
+                "gwd:goblin_2_5",
+                "gwd:goblin_2_6"
+            ],
+            "combat_level": 12,
+            "animations": {
+                "stand": "gwd:goblin_stand",
+                "walk": "gwd:goblin_walk"
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "colours": [
+                [
+                    5177,
+                    4283
+                ],
+                [
+                    5169,
+                    4275
+                ],
+                [
+                    5165,
+                    4271
+                ],
+                [
+                    10401,
+                    16553
+                ],
+                [
+                    10396,
+                    16549
+                ]
+            ],
+            "ambient": 20,
+            "render_priority": true
+        }
+    },
+    "gwd:goblin_3": {
+        "cache": {
+            "name": "Goblin",
+            "models": [
+                "gwd:goblin_3_2",
+                "gwd:goblin_3_3",
+                "gwd:goblin_3_4",
+                "gwd:goblin_3_5",
+                "gwd:goblin_5",
+                "gwd:goblin_3_6",
+                "gwd:goblin_3_7"
+            ],
+            "combat_level": 12,
+            "animations": {
+                "stand": "gwd:goblin_3_stand",
+                "walk": "gwd:goblin_3_walk"
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "colours": [
+                [
+                    5177,
+                    8379
+                ],
+                [
+                    5169,
+                    8371
+                ],
+                [
+                    5165,
+                    8367
+                ],
+                [
+                    10401,
+                    3239
+                ],
+                [
+                    10396,
+                    3235
+                ]
+            ],
+            "ambient": 20,
+            "render_priority": true
+        }
+    },
+    "gwd:goblin_4": {
+        "cache": {
+            "name": "Goblin",
+            "models": [
+                "gwd:goblin_3_2",
+                "gwd:goblin_3_3",
+                "gwd:goblin_3_4",
+                "gwd:goblin_3_5",
+                "gwd:goblin_5",
+                "gwd:goblin_3_6",
+                "gwd:goblin_4_2"
+            ],
+            "combat_level": 15,
+            "animations": {
+                "stand": "gwd:goblin_4_stand",
+                "walk": "gwd:goblin_4_walk"
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "colours": [
+                [
+                    5177,
+                    10295
+                ],
+                [
+                    5169,
+                    10415
+                ],
+                [
+                    5165,
+                    10411
+                ],
+                [
+                    10401,
+                    32803
+                ],
+                [
+                    10396,
+                    32798
+                ]
+            ],
+            "ambient": 20,
+            "render_priority": true
+        }
+    },
+    "gwd:goblin_5": {
+        "cache": {
+            "name": "Goblin",
+            "models": [
+                "gwd:goblin_2_2",
+                "gwd:goblin_2_3",
+                "gwd:goblin_2_4",
+                "gwd:goblin_4",
+                "gwd:goblin_5",
+                "gwd:goblin_6",
+                "gwd:goblin_5_2"
+            ],
+            "combat_level": 13,
+            "animations": {
+                "stand": "gwd:goblin_stand",
+                "walk": "gwd:goblin_walk"
+            },
+            "options": [
+                null,
+                "Attack",
+                null,
+                null,
+                null
+            ],
+            "colours": [
+                [
+                    5177,
+                    5276
+                ],
+                [
+                    5169,
+                    5272
+                ],
+                [
+                    5165,
+                    5268
+                ],
+                [
+                    10401,
+                    7690
+                ],
+                [
+                    10396,
+                    8070
+                ]
+            ],
+            "ambient": 20,
+            "render_priority": true
+        }
+    }
+}

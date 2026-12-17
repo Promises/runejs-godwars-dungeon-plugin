@@ -1,0 +1,123 @@
+{
+    "gwd:bandos_hilt": {
+        "cache": {
+            "name": "Bandos hilt",
+            "value": 500000,
+            "members": true,
+            "model": {
+                "inventory": "gwd:bandos_hilt",
+                "zoom": 868,
+                "rotation_x": 618,
+                "rotation_y": 203,
+                "offset_x": 1,
+                "offset_y": 1
+            }
+        }
+    },
+    "gwd:bandos_chestplate": {
+        "cache": {
+            "name": "Bandos chestplate",
+            "value": 265000,
+            "members": true,
+            "inventory_options": [
+                null,
+                "Wear",
+                null,
+                null,
+                null
+            ],
+            "model": {
+                "inventory": "gwd:bandos_chestplate",
+                "zoom": 984,
+                "rotation_x": 501,
+                "rotation_y": 6,
+                "offset_x": 1,
+                "offset_y": 4
+            },
+            "wear": {
+                "male": [
+                    "gwd:bandos_chestplate_2",
+                    "gwd:bandos_chestplate_3",
+                    -1
+                ],
+                "female": [
+                    "gwd:bandos_chestplate_4",
+                    "gwd:bandos_chestplate_5",
+                    -1
+                ],
+                "male_offset": 0,
+                "female_offset": 0
+            }
+        }
+    },
+    "gwd:bandos_tassets": {
+        "cache": {
+            "name": "Bandos tassets",
+            "value": 272500,
+            "members": true,
+            "inventory_options": [
+                null,
+                "Wear",
+                null,
+                null,
+                null
+            ],
+            "model": {
+                "inventory": "gwd:bandos_tassets",
+                "zoom": 854,
+                "rotation_x": 540,
+                "rotation_y": 2039,
+                "offset_x": 3,
+                "offset_y": 3
+            },
+            "wear": {
+                "male": [
+                    "gwd:bandos_tassets_2",
+                    -1,
+                    -1
+                ],
+                "female": [
+                    "gwd:bandos_tassets_3",
+                    -1,
+                    -1
+                ],
+                "male_offset": 0,
+                "female_offset": 0
+            }
+        }
+    },
+    "gwd:bandos_boots": {
+        "cache": {
+            "name": "Bandos boots",
+            "value": 25000,
+            "members": true,
+            "inventory_options": [
+                null,
+                "Wear",
+                null,
+                null,
+                null
+            ],
+            "model": {
+                "inventory": "gwd:bandos_boots",
+                "zoom": 724,
+                "rotation_x": 171,
+                "offset_y": -7
+            },
+            "wear": {
+                "male": [
+                    "gwd:bandos_boots_2",
+                    -1,
+                    -1
+                ],
+                "female": [
+                    "gwd:bandos_boots_3",
+                    -1,
+                    -1
+                ],
+                "male_offset": 0,
+                "female_offset": 0
+            }
+        }
+    }
+}

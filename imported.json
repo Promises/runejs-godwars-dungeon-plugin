@@ -1,0 +1,741 @@
+{
+    "source": {
+        "name": "openrs2:352",
+        "data_sha256": "586429dd94139ab497242ae3bf86d1dcd676349e3446dccc80dec058287c00b8",
+        "keys_sha256": "e22b3d564b302da633bd4b8701e264df37c65ce5666042facda67e5dd3c60481"
+    },
+    "selection": {
+        "squares": [
+            "44_82",
+            "44_83",
+            "45_82",
+            "45_83"
+        ],
+        "npcs": [
+            6458,
+            6459,
+            6460,
+            6461,
+            6462,
+            6463,
+            6464,
+            6465,
+            6466,
+            6467,
+            6468,
+            6469,
+            6470,
+            6471,
+            6472,
+            6473,
+            6474,
+            6475,
+            6476,
+            6477,
+            6478
+        ],
+        "items": [
+            11812,
+            11832,
+            11834,
+            11836
+        ]
+    },
+    "imported": {
+        "npcs": {
+            "gwd:general_graardor": 6458,
+            "gwd:sergeant_strongstack": 6459,
+            "gwd:sergeant_steelwill": 6460,
+            "gwd:sergeant_grimspike": 6461,
+            "gwd:ogre": 6462,
+            "gwd:jogre": 6463,
+            "gwd:cyclops": 6464,
+            "gwd:cyclops_2": 6465,
+            "gwd:ork": 6466,
+            "gwd:ork_2": 6467,
+            "gwd:ork_3": 6468,
+            "gwd:ork_4": 6469,
+            "gwd:hobgoblin": 6470,
+            "gwd:spiritual_ranger": 6471,
+            "gwd:spiritual_warrior": 6472,
+            "gwd:spiritual_mage": 6473,
+            "gwd:goblin": 6474,
+            "gwd:goblin_2": 6475,
+            "gwd:goblin_3": 6476,
+            "gwd:goblin_4": 6477,
+            "gwd:goblin_5": 6478
+        },
+        "objects": {
+            "gwd:broken_catapult": 26307,
+            "gwd:crossbow": 26308,
+            "gwd:chain": 26309,
+            "gwd:skeleton": 26313,
+            "gwd:hammer": 26315,
+            "gwd:armour": 26316,
+            "gwd:ladder": 26317,
+            "gwd:arm": 26319,
+            "gwd:barrels": 26320,
+            "gwd:old_axe": 26324,
+            "gwd:column": 26325,
+            "gwd:cannonball": 26326,
+            "gwd:spikes": 26327,
+            "gwd:spikes_2": 26329,
+            "gwd:barrels_2": 26331,
+            "gwd:pole": 26332,
+            "gwd:catapult": 26333,
+            "gwd:crates": 26334,
+            "gwd:crates_2": 26335,
+            "gwd:crossbow_2": 26336,
+            "gwd:crates_3": 26337,
+            "gwd:spikes_3": 26339,
+            "gwd:wood": 26340,
+            "gwd:spikes_4": 26341,
+            "gwd:stormram": 26342,
+            "gwd:skullshield": 26343,
+            "gwd:barrels_3": 26344,
+            "gwd:boards": 26345,
+            "gwd:crane": 26346,
+            "gwd:handle": 26347,
+            "gwd:frozen_warrior": 26350,
+            "gwd:frozen_warrior_2": 26351,
+            "gwd:frozen_warrior_3": 26353,
+            "gwd:frozen_warrior_4": 26355,
+            "gwd:frozen_warrior_5": 26357,
+            "gwd:frozen_demon": 26359,
+            "gwd:frozen_orc": 26360,
+            "gwd:frozen_orc_2": 26362,
+            "gwd:armadyl_altar": 26365,
+            "gwd:pillar": 26379,
+            "gwd:pillar_2": 26380,
+            "gwd:object_26381": 26381,
+            "gwd:object_26384": 26384,
+            "gwd:object_26385": 26385,
+            "gwd:object_26386": 26386,
+            "gwd:object_26387": 26387,
+            "gwd:object_26388": 26388,
+            "gwd:object_26390": 26390,
+            "gwd:object_26391": 26391,
+            "gwd:object_26392": 26392,
+            "gwd:object_26393": 26393,
+            "gwd:object_26396": 26396,
+            "gwd:object_26397": 26397,
+            "gwd:object_26398": 26398,
+            "gwd:object_26399": 26399,
+            "gwd:object_26423": 26423,
+            "gwd:object_26424": 26424,
+            "gwd:object_26425": 26425,
+            "gwd:object_26426": 26426,
+            "gwd:object_26427": 26427,
+            "gwd:object_26435": 26435,
+            "gwd:object_26436": 26436,
+            "gwd:object_26437": 26437,
+            "gwd:object_26438": 26438,
+            "gwd:object_26439": 26439,
+            "gwd:object_26440": 26440,
+            "gwd:object_26441": 26441,
+            "gwd:object_26469": 26469,
+            "gwd:object_26470": 26470,
+            "gwd:object_26471": 26471,
+            "gwd:object_26472": 26472,
+            "gwd:object_26473": 26473,
+            "gwd:object_26474": 26474,
+            "gwd:object_26475": 26475,
+            "gwd:object_26476": 26476,
+            "gwd:object_26477": 26477,
+            "gwd:object_26478": 26478,
+            "gwd:object_26479": 26479,
+            "gwd:object_26480": 26480,
+            "gwd:object_26481": 26481,
+            "gwd:object_26482": 26482,
+            "gwd:object_26483": 26483,
+            "gwd:object_26484": 26484,
+            "gwd:object_26485": 26485,
+            "gwd:object_26486": 26486,
+            "gwd:large_geyser": 26491,
+            "gwd:object_26493": 26493,
+            "gwd:snowfall": 26494,
+            "gwd:object_26500": 26500,
+            "gwd:object_26501": 26501,
+            "gwd:big_door": 26502,
+            "gwd:object_26508": 26508,
+            "gwd:object_26509": 26509,
+            "gwd:object_26510": 26510,
+            "gwd:object_26511": 26511,
+            "gwd:crate": 26519,
+            "gwd:battering_ram": 26310,
+            "gwd:arrow": 26311,
+            "gwd:broken_mast": 26312,
+            "gwd:wheel": 26314,
+            "gwd:crate_2": 26318,
+            "gwd:crate_3": 26328,
+            "gwd:barrels_4": 26330,
+            "gwd:crates_4": 26338,
+            "gwd:frozen_warrior_6": 26348,
+            "gwd:frozen_warrior_7": 26349,
+            "gwd:frozen_warrior_8": 26354,
+            "gwd:frozen_warrior_9": 26356,
+            "gwd:frozen_demon_2": 26358,
+            "gwd:frozen_orc_3": 26361,
+            "gwd:bandos_altar": 26366,
+            "gwd:object_26414": 26414,
+            "gwd:object_26459": 26459,
+            "gwd:object_26460": 26460,
+            "gwd:big_door_2": 26461,
+            "gwd:object_26463": 26463,
+            "gwd:door": 26464,
+            "gwd:object_26465": 26465,
+            "gwd:object_26466": 26466,
+            "gwd:object_26467": 26467,
+            "gwd:object_26468": 26468,
+            "gwd:object_26487": 26487,
+            "gwd:object_26488": 26488,
+            "gwd:object_26489": 26489,
+            "gwd:object_26490": 26490,
+            "gwd:big_door_3": 26503,
+            "gwd:object_21804": 21804,
+            "gwd:battle_tower": 26306,
+            "gwd:frozen_warrior_10": 26352,
+            "gwd:saradomin_altar": 26364,
+            "gwd:rope": 26370,
+            "gwd:object_26371": 26371,
+            "gwd:object_26375": 26375,
+            "gwd:rope_2": 26422,
+            "gwd:object_26428": 26428,
+            "gwd:object_26429": 26429,
+            "gwd:object_26430": 26430,
+            "gwd:object_26431": 26431,
+            "gwd:frozen_door": 26457,
+            "gwd:frozen_door_2": 26458,
+            "gwd:waterfall": 26497,
+            "gwd:waterfall_2": 26498,
+            "gwd:waterfall_3": 26499,
+            "gwd:big_door_4": 26504,
+            "gwd:object_26512": 26512,
+            "gwd:object_26513": 26513,
+            "gwd:object_26514": 26514,
+            "gwd:object_26515": 26515,
+            "gwd:object_26516": 26516,
+            "gwd:object_26517": 26517,
+            "gwd:object_26561": 26561,
+            "gwd:object_26562": 26562,
+            "gwd:zamorak_altar": 26363,
+            "gwd:object_26367": 26367,
+            "gwd:big_hole": 26368,
+            "gwd:object_26389": 26389,
+            "gwd:object_26442": 26442,
+            "gwd:object_26443": 26443,
+            "gwd:object_26444": 26444,
+            "gwd:object_26445": 26445,
+            "gwd:object_26446": 26446,
+            "gwd:object_26447": 26447,
+            "gwd:object_26448": 26448,
+            "gwd:object_26449": 26449,
+            "gwd:object_26450": 26450,
+            "gwd:object_26451": 26451,
+            "gwd:object_26452": 26452,
+            "gwd:object_26453": 26453,
+            "gwd:object_26454": 26454,
+            "gwd:object_26455": 26455,
+            "gwd:object_26456": 26456,
+            "gwd:big_door_5": 26505,
+            "gwd:ice_bridge": 26518,
+            "gwd:rope_3": 26369,
+            "gwd:rope_4": 26374,
+            "gwd:rock": 26373,
+            "gwd:rock_2": 26372,
+            "gwd:rock_3": 26377,
+            "gwd:rock_4": 26376
+        },
+        "items": {
+            "gwd:bandos_hilt": 11812,
+            "gwd:bandos_chestplate": 11832,
+            "gwd:bandos_tassets": 11834,
+            "gwd:bandos_boots": 11836
+        },
+        "models": {
+            "gwd:broken_catapult": 27927,
+            "gwd:crossbow": 27900,
+            "gwd:chain": 27926,
+            "gwd:skeleton": 27929,
+            "gwd:hammer": 27912,
+            "gwd:armour": 27898,
+            "gwd:ladder": 27913,
+            "gwd:arm": 27908,
+            "gwd:barrels": 27897,
+            "gwd:old_axe": 27893,
+            "gwd:column": 27931,
+            "gwd:cannonball": 27907,
+            "gwd:spikes": 27921,
+            "gwd:spikes_2": 27919,
+            "gwd:barrels_2": 27910,
+            "gwd:pole": 27920,
+            "gwd:catapult": 27914,
+            "gwd:crates": 27899,
+            "gwd:crates_2": 27918,
+            "gwd:crossbow_2": 27934,
+            "gwd:crates_3": 27909,
+            "gwd:spikes_3": 27932,
+            "gwd:wood": 27901,
+            "gwd:spikes_4": 27925,
+            "gwd:stormram": 27924,
+            "gwd:skullshield": 27894,
+            "gwd:barrels_3": 27933,
+            "gwd:boards": 27915,
+            "gwd:crane": 27896,
+            "gwd:handle": 27923,
+            "gwd:frozen_warrior": 27790,
+            "gwd:frozen_warrior_2": 27809,
+            "gwd:frozen_warrior_2_2": 27794,
+            "gwd:frozen_warrior_2_3": 27792,
+            "gwd:frozen_warrior_3": 27789,
+            "gwd:frozen_warrior_4": 27806,
+            "gwd:frozen_warrior_5": 27788,
+            "gwd:frozen_demon": 27796,
+            "gwd:frozen_demon_2": 27793,
+            "gwd:frozen_orc": 27797,
+            "gwd:frozen_orc_2": 27798,
+            "gwd:armadyl_altar": 27773,
+            "gwd:armadyl_altar_2": 27746,
+            "gwd:pillar": 23316,
+            "gwd:pillar_2": 23314,
+            "gwd:object_26381": 23315,
+            "gwd:object_26384": 27816,
+            "gwd:object_26385": 27814,
+            "gwd:object_26386": 27818,
+            "gwd:object_26387": 27812,
+            "gwd:object_26388": 27831,
+            "gwd:object_26390": 27825,
+            "gwd:object_26392": 27830,
+            "gwd:object_26393": 27833,
+            "gwd:object_26399": 27819,
+            "gwd:object_26423": 27738,
+            "gwd:object_26423_2": 27730,
+            "gwd:object_26423_3": 27709,
+            "gwd:object_26424": 27716,
+            "gwd:object_26425": 27705,
+            "gwd:object_26425_2": 27706,
+            "gwd:object_26426": 27745,
+            "gwd:object_26427": 27719,
+            "gwd:object_26427_2": 27742,
+            "gwd:object_26427_3": 27727,
+            "gwd:object_26435": 27726,
+            "gwd:object_26435_2": 27731,
+            "gwd:object_26435_3": 27718,
+            "gwd:object_26436": 27737,
+            "gwd:object_26437": 27708,
+            "gwd:object_26438": 27720,
+            "gwd:object_26438_2": 27703,
+            "gwd:object_26439": 27704,
+            "gwd:object_26440": 27711,
+            "gwd:object_26440_2": 27740,
+            "gwd:object_26441": 27735,
+            "gwd:object_26469": 27760,
+            "gwd:object_26469_2": 27775,
+            "gwd:object_26470": 27779,
+            "gwd:object_26471": 27772,
+            "gwd:object_26472": 27764,
+            "gwd:object_26473": 27780,
+            "gwd:object_26474": 27754,
+            "gwd:object_26475": 27765,
+            "gwd:object_26476": 27751,
+            "gwd:object_26477": 27767,
+            "gwd:object_26478": 27771,
+            "gwd:object_26479": 27762,
+            "gwd:object_26480": 27776,
+            "gwd:object_26481": 27766,
+            "gwd:object_26482": 27758,
+            "gwd:object_26483": 27753,
+            "gwd:object_26484": 27756,
+            "gwd:object_26485": 27770,
+            "gwd:object_26486": 27757,
+            "gwd:large_geyser": 22050,
+            "gwd:object_26493": 27739,
+            "gwd:snowfall": 27935,
+            "gwd:object_26500": 27714,
+            "gwd:big_door": 27710,
+            "gwd:object_26508": 27712,
+            "gwd:object_26510": 27732,
+            "gwd:battering_ram": 27902,
+            "gwd:arrow": 27917,
+            "gwd:broken_mast": 27911,
+            "gwd:wheel": 27905,
+            "gwd:crate_2": 27895,
+            "gwd:crate_3": 27928,
+            "gwd:barrels_4": 27904,
+            "gwd:crates_4": 27903,
+            "gwd:frozen_warrior_6": 27808,
+            "gwd:frozen_warrior_6_2": 27800,
+            "gwd:frozen_warrior_7": 27802,
+            "gwd:frozen_warrior_7_2": 27799,
+            "gwd:frozen_warrior_8": 27807,
+            "gwd:frozen_warrior_8_2": 27791,
+            "gwd:frozen_warrior_9": 27803,
+            "gwd:frozen_demon_2_2": 27795,
+            "gwd:frozen_orc_3": 27801,
+            "gwd:bandos_altar": 27752,
+            "gwd:object_26414": 27827,
+            "gwd:object_26459": 27707,
+            "gwd:big_door_2": 27724,
+            "gwd:object_26463": 27736,
+            "gwd:object_26465": 27725,
+            "gwd:object_26467": 27733,
+            "gwd:object_26487": 27612,
+            "gwd:object_26488": 27614,
+            "gwd:object_26489": 27613,
+            "gwd:object_26490": 27615,
+            "gwd:battle_tower": 27906,
+            "gwd:frozen_warrior_10": 27804,
+            "gwd:saradomin_altar": 27774,
+            "gwd:rope": 27837,
+            "gwd:rope_2": 27839,
+            "gwd:object_26428": 27722,
+            "gwd:object_26429": 27715,
+            "gwd:object_26430": 27741,
+            "gwd:object_26431": 27728,
+            "gwd:frozen_door": 27734,
+            "gwd:frozen_door_2": 27717,
+            "gwd:waterfall": 27783,
+            "gwd:waterfall_2": 27781,
+            "gwd:waterfall_3": 27782,
+            "gwd:object_26512": 27702,
+            "gwd:object_26514": 27729,
+            "gwd:object_26516": 27713,
+            "gwd:zamorak_altar": 27778,
+            "gwd:object_26367": 27747,
+            "gwd:big_hole": 27786,
+            "gwd:object_26389": 27823,
+            "gwd:object_26442": 27884,
+            "gwd:object_26444": 27883,
+            "gwd:object_26445": 27888,
+            "gwd:object_26447": 27886,
+            "gwd:object_26448": 27891,
+            "gwd:object_26450": 27885,
+            "gwd:object_26451": 27889,
+            "gwd:object_26453": 27887,
+            "gwd:object_26454": 27892,
+            "gwd:object_26456": 27890,
+            "gwd:ice_bridge": 21617,
+            "gwd:general_graardor": 27660,
+            "gwd:general_graardor_2": 27665,
+            "gwd:sergeant_strongstack": 28183,
+            "gwd:sergeant_strongstack_2": 24425,
+            "gwd:sergeant_steelwill": 28180,
+            "gwd:sergeant_steelwill_2": 28182,
+            "gwd:sergeant_grimspike": 28181,
+            "gwd:ogre": 20383,
+            "gwd:ogre_2": 20368,
+            "gwd:cyclops": 26407,
+            "gwd:cyclops_2": 27670,
+            "gwd:cyclops_3": 27669,
+            "gwd:cyclops_4": 27668,
+            "gwd:cyclops_2_2": 26406,
+            "gwd:cyclops_2_3": 27671,
+            "gwd:ork": 27662,
+            "gwd:ork_2": 27659,
+            "gwd:ork_3": 16314,
+            "gwd:ork_2_2": 27661,
+            "gwd:ork_2_3": 27657,
+            "gwd:spiritual_ranger": 27663,
+            "gwd:spiritual_ranger_2": 27667,
+            "gwd:spiritual_warrior": 27658,
+            "gwd:spiritual_mage": 27664,
+            "gwd:goblin": 28170,
+            "gwd:goblin_2": 28168,
+            "gwd:goblin_3": 28179,
+            "gwd:goblin_4": 28165,
+            "gwd:goblin_5": 28169,
+            "gwd:goblin_6": 28173,
+            "gwd:goblin_7": 24498,
+            "gwd:goblin_2_2": 28172,
+            "gwd:goblin_2_3": 28166,
+            "gwd:goblin_2_4": 28178,
+            "gwd:goblin_2_5": 28174,
+            "gwd:goblin_2_6": 24505,
+            "gwd:goblin_3_2": 28171,
+            "gwd:goblin_3_3": 28167,
+            "gwd:goblin_3_4": 28177,
+            "gwd:goblin_3_5": 28164,
+            "gwd:goblin_3_6": 28175,
+            "gwd:goblin_3_7": 28176,
+            "gwd:goblin_4_2": 24507,
+            "gwd:goblin_5_2": 24502,
+            "gwd:bandos_hilt": 28073,
+            "gwd:bandos_chestplate": 28042,
+            "gwd:bandos_chestplate_2": 27636,
+            "gwd:bandos_chestplate_3": 27630,
+            "gwd:bandos_chestplate_4": 27644,
+            "gwd:bandos_chestplate_5": 27642,
+            "gwd:bandos_tassets": 28047,
+            "gwd:bandos_tassets_2": 27625,
+            "gwd:bandos_tassets_3": 27640,
+            "gwd:bandos_boots": 28040,
+            "gwd:bandos_boots_2": 27637,
+            "gwd:bandos_boots_3": 19951,
+            "gwd:rope_3": 27840,
+            "gwd:rock": 27836,
+            "gwd:rock_2": 27838
+        },
+        "sequences": {
+            "gwd:pillar_idle": 6069,
+            "gwd:large_geyser_idle": 5771,
+            "gwd:snowfall_idle": 7001,
+            "gwd:object_26487_idle": 3743,
+            "gwd:waterfall_idle": 7024,
+            "gwd:big_hole_idle": 6987,
+            "gwd:general_graardor_stand": 7017,
+            "gwd:general_graardor_walk": 7016,
+            "gwd:sergeant_strongstack_stand": 6153,
+            "gwd:sergeant_strongstack_walk": 6152,
+            "gwd:goblin_stand": 6181,
+            "gwd:goblin_walk": 6180,
+            "gwd:goblin_3_stand": 6139,
+            "gwd:goblin_3_walk": 6138,
+            "gwd:goblin_4_stand": 6186,
+            "gwd:goblin_4_walk": 6187
+        },
+        "frames": {
+            "gwd:pillar_idle": 1531,
+            "gwd:large_geyser_idle": 1485,
+            "gwd:snowfall_idle": 1753,
+            "gwd:waterfall_idle": 1746,
+            "gwd:big_hole_idle": 1747,
+            "gwd:general_graardor_stand": 1124,
+            "gwd:sergeant_strongstack_stand": 1575,
+            "gwd:goblin_stand": 1576,
+            "gwd:goblin_3_stand": 1578
+        },
+        "framemaps": {
+            "gwd:pillar_idle": 1374,
+            "gwd:large_geyser_idle": 1333,
+            "gwd:snowfall_idle": 1572,
+            "gwd:waterfall_idle": 1565,
+            "gwd:big_hole_idle": 1566,
+            "gwd:general_graardor_stand": 1003,
+            "gwd:sergeant_strongstack_stand": 1414,
+            "gwd:goblin_stand": 1415
+        },
+        "varbits": {
+            "gwd:object_26371": 3967,
+            "gwd:object_26375": 3968
+        },
+        "varps": {
+            "gwd:object_26371": 1048
+        }
+    },
+    "shared": {
+        "objects": [
+            84,
+            85,
+            1503,
+            2752,
+            16399,
+            16431,
+            17030,
+            18405
+        ],
+        "models": [
+            1095,
+            1105,
+            1112,
+            1126,
+            5256,
+            10280,
+            10281,
+            10282,
+            10334,
+            16317,
+            17460
+        ],
+        "sequences": [
+            162,
+            166,
+            357,
+            358,
+            2931,
+            2932,
+            4318,
+            4319,
+            4649,
+            4650
+        ],
+        "frames": [
+            146
+        ]
+    },
+    "dropped": {
+        "objects:frozen_warrior": [
+            27
+        ],
+        "objects:frozen_warrior_2": [
+            27
+        ],
+        "objects:frozen_warrior_3": [
+            27
+        ],
+        "objects:frozen_warrior_4": [
+            27
+        ],
+        "objects:frozen_warrior_5": [
+            27
+        ],
+        "objects:frozen_demon": [
+            27
+        ],
+        "objects:frozen_orc": [
+            27
+        ],
+        "objects:frozen_orc_2": [
+            27
+        ],
+        "objects:armadyl_altar": [
+            27
+        ],
+        "objects:object_26399": [
+            27
+        ],
+        "objects:object_26469": [
+            27
+        ],
+        "objects:object_26470": [
+            27
+        ],
+        "objects:object_26471": [
+            27
+        ],
+        "objects:object_26472": [
+            27
+        ],
+        "objects:object_26473": [
+            27
+        ],
+        "objects:object_26474": [
+            27
+        ],
+        "objects:object_26475": [
+            27
+        ],
+        "objects:object_26476": [
+            27
+        ],
+        "objects:object_26477": [
+            27
+        ],
+        "objects:object_26478": [
+            27
+        ],
+        "objects:object_26479": [
+            27
+        ],
+        "objects:object_26480": [
+            27
+        ],
+        "objects:object_26481": [
+            27
+        ],
+        "objects:object_26482": [
+            27
+        ],
+        "objects:object_26483": [
+            27
+        ],
+        "objects:object_26484": [
+            27
+        ],
+        "objects:big_door": [
+            27
+        ],
+        "objects:object_26508": [
+            27
+        ],
+        "objects:object_26509": [
+            27
+        ],
+        "objects:object_26510": [
+            27
+        ],
+        "objects:object_26511": [
+            27
+        ],
+        "objects:frozen_warrior_6": [
+            27
+        ],
+        "objects:frozen_warrior_7": [
+            27
+        ],
+        "objects:frozen_warrior_8": [
+            27
+        ],
+        "objects:frozen_warrior_9": [
+            27
+        ],
+        "objects:frozen_demon_2": [
+            27
+        ],
+        "objects:frozen_orc_3": [
+            27
+        ],
+        "objects:bandos_altar": [
+            27
+        ],
+        "objects:object_26414": [
+            27
+        ],
+        "objects:big_door_2": [
+            27
+        ],
+        "objects:object_26465": [
+            27
+        ],
+        "objects:object_26466": [
+            27
+        ],
+        "objects:object_26467": [
+            27
+        ],
+        "objects:object_26468": [
+            27
+        ],
+        "objects:big_door_3": [
+            27
+        ],
+        "objects:frozen_warrior_10": [
+            27
+        ],
+        "objects:saradomin_altar": [
+            27
+        ],
+        "objects:frozen_door": [
+            27
+        ],
+        "objects:frozen_door_2": [
+            27
+        ],
+        "objects:big_door_4": [
+            27
+        ],
+        "objects:object_26514": [
+            27
+        ],
+        "objects:object_26515": [
+            27
+        ],
+        "objects:object_26516": [
+            27
+        ],
+        "objects:object_26517": [
+            27
+        ],
+        "objects:zamorak_altar": [
+            27
+        ],
+        "objects:object_26367": [
+            27
+        ],
+        "objects:object_26389": [
+            27
+        ],
+        "objects:big_door_5": [
+            27
+        ]
+    }
+}

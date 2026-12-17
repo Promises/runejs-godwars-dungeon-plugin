@@ -1,0 +1,2475 @@
+{
+    "gwd:broken_catapult": {
+        "cache": {
+            "name": "Broken catapult",
+            "models": [
+                "gwd:broken_catapult"
+            ],
+            "size_x": 2,
+            "size_y": 3,
+            "adjust_to_terrain": true
+        }
+    },
+    "gwd:crossbow": {
+        "cache": {
+            "name": "Crossbow",
+            "models": [
+                "gwd:crossbow"
+            ],
+            "size_x": 3,
+            "size_y": 3,
+            "adjust_to_terrain": true
+        }
+    },
+    "gwd:chain": {
+        "cache": {
+            "name": "Chain",
+            "models": [
+                "gwd:chain"
+            ],
+            "adjust_to_terrain": true
+        }
+    },
+    "gwd:skeleton": {
+        "cache": {
+            "name": "Skeleton",
+            "models": [
+                "gwd:skeleton"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:hammer": {
+        "cache": {
+            "name": "Hammer",
+            "models": [
+                "gwd:hammer"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:armour": {
+        "cache": {
+            "name": "Armour",
+            "models": [
+                "gwd:armour"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:ladder": {
+        "cache": {
+            "name": "Ladder",
+            "models": [
+                "gwd:ladder"
+            ],
+            "size_x": 2,
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:arm": {
+        "cache": {
+            "name": "Arm",
+            "models": [
+                "gwd:arm"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:barrels": {
+        "cache": {
+            "name": "Barrels",
+            "models": [
+                "gwd:barrels"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:old_axe": {
+        "cache": {
+            "name": "Old axe",
+            "models": [
+                "gwd:old_axe"
+            ],
+            "size_y": 2,
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:column": {
+        "cache": {
+            "name": "Column",
+            "models": [
+                "gwd:column"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:cannonball": {
+        "cache": {
+            "name": "Cannonball",
+            "models": [
+                "gwd:cannonball"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:spikes": {
+        "cache": {
+            "name": "Spikes",
+            "models": [
+                "gwd:spikes"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25,
+            "scale_x": 100,
+            "scale_y": 100
+        }
+    },
+    "gwd:spikes_2": {
+        "cache": {
+            "name": "Spikes",
+            "models": [
+                "gwd:spikes_2"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:barrels_2": {
+        "cache": {
+            "name": "Barrels",
+            "models": [
+                "gwd:barrels_2"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:pole": {
+        "cache": {
+            "name": "Pole",
+            "models": [
+                "gwd:pole"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:catapult": {
+        "cache": {
+            "name": "Catapult",
+            "models": [
+                "gwd:catapult"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:crates": {
+        "cache": {
+            "name": "Crates",
+            "models": [
+                "gwd:crates"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:crates_2": {
+        "cache": {
+            "name": "Crates",
+            "models": [
+                "gwd:crates_2"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:crossbow_2": {
+        "cache": {
+            "name": "Crossbow",
+            "models": [
+                "gwd:crossbow_2"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:crates_3": {
+        "cache": {
+            "name": "Crates",
+            "models": [
+                "gwd:crates_3"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:spikes_3": {
+        "cache": {
+            "name": "Spikes",
+            "models": [
+                "gwd:spikes_3"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:wood": {
+        "cache": {
+            "name": "Wood",
+            "models": [
+                "gwd:wood"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:spikes_4": {
+        "cache": {
+            "name": "Spikes",
+            "models": [
+                "gwd:spikes_4"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:stormram": {
+        "cache": {
+            "name": "Stormram",
+            "models": [
+                "gwd:stormram"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:skullshield": {
+        "cache": {
+            "name": "Skullshield",
+            "models": [
+                "gwd:skullshield"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:barrels_3": {
+        "cache": {
+            "name": "Barrels",
+            "models": [
+                "gwd:barrels_3"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:boards": {
+        "cache": {
+            "name": "Boards",
+            "models": [
+                "gwd:boards"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:crane": {
+        "cache": {
+            "name": "Crane",
+            "models": [
+                "gwd:crane"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:handle": {
+        "cache": {
+            "name": "Handle",
+            "models": [
+                "gwd:handle"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:frozen_warrior": {
+        "cache": {
+            "name": "Frozen warrior",
+            "models": [
+                "gwd:frozen_warrior",
+                "gwd:frozen_warrior_2"
+            ],
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:frozen_warrior_2": {
+        "cache": {
+            "name": "Frozen warrior",
+            "models": [
+                "gwd:frozen_warrior_2_2",
+                "gwd:frozen_warrior_2_3"
+            ],
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:frozen_warrior_3": {
+        "cache": {
+            "name": "Frozen warrior",
+            "models": [
+                "gwd:frozen_warrior_3"
+            ],
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:frozen_warrior_4": {
+        "cache": {
+            "name": "Frozen warrior",
+            "models": [
+                "gwd:frozen_warrior_4"
+            ],
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:frozen_warrior_5": {
+        "cache": {
+            "name": "Frozen warrior",
+            "models": [
+                "gwd:frozen_warrior_5"
+            ],
+            "size_y": 2,
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:frozen_demon": {
+        "cache": {
+            "name": "Frozen demon",
+            "models": [
+                "gwd:frozen_demon",
+                "gwd:frozen_demon_2"
+            ],
+            "size_x": 3,
+            "size_y": 3,
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:frozen_orc": {
+        "cache": {
+            "name": "Frozen orc",
+            "models": [
+                "gwd:frozen_orc"
+            ],
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:frozen_orc_2": {
+        "cache": {
+            "name": "Frozen orc",
+            "models": [
+                "gwd:frozen_orc_2"
+            ],
+            "size_x": 2,
+            "size_y": 2,
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:armadyl_altar": {
+        "cache": {
+            "name": "Armadyl altar",
+            "models": [
+                "gwd:armadyl_altar",
+                "gwd:armadyl_altar_2"
+            ],
+            "size_x": 3,
+            "size_y": 3,
+            "interactive": 1,
+            "ambient": 15,
+            "options": [
+                "Pray",
+                "Teleport",
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:pillar": {
+        "cache": {
+            "name": "Pillar",
+            "models": [
+                "gwd:pillar"
+            ],
+            "size_y": 9,
+            "interactive": 1,
+            "non_flat_shading": true,
+            "animation": "gwd:pillar_idle",
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:pillar_2": {
+        "cache": {
+            "name": "Pillar",
+            "models": [
+                "gwd:pillar_2"
+            ],
+            "size_y": 9,
+            "interactive": 1,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "options": [
+                "Grapple",
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:object_26381": {
+        "cache": {
+            "models": [
+                "gwd:object_26381"
+            ],
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26384": {
+        "cache": {
+            "models": [
+                "gwd:object_26384"
+            ],
+            "size_y": 2,
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true
+        }
+    },
+    "gwd:object_26385": {
+        "cache": {
+            "models": [
+                "gwd:object_26385"
+            ],
+            "size_x": 2,
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true
+        }
+    },
+    "gwd:object_26386": {
+        "cache": {
+            "models": [
+                "gwd:object_26386"
+            ],
+            "size_x": 2,
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true
+        }
+    },
+    "gwd:object_26387": {
+        "cache": {
+            "models": [
+                "gwd:object_26387"
+            ],
+            "size_x": 2,
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true
+        }
+    },
+    "gwd:object_26388": {
+        "cache": {
+            "models": [
+                "gwd:object_26388"
+            ],
+            "size_x": 2,
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true
+        }
+    },
+    "gwd:object_26390": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26390",
+                    22
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true
+        }
+    },
+    "gwd:object_26391": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26390",
+                    22
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "mirrored": true
+        }
+    },
+    "gwd:object_26392": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26392",
+                    22
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true
+        }
+    },
+    "gwd:object_26393": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26393",
+                    22
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true
+        }
+    },
+    "gwd:object_26396": {
+        "cache": {
+            "typed_models": [
+                [
+                    1095,
+                    22
+                ]
+            ],
+            "adjust_to_terrain": true,
+            "colours": [
+                [
+                    127,
+                    34927
+                ]
+            ]
+        }
+    },
+    "gwd:object_26397": {
+        "cache": {
+            "typed_models": [
+                [
+                    1112,
+                    22
+                ]
+            ],
+            "adjust_to_terrain": true,
+            "colours": [
+                [
+                    127,
+                    34927
+                ]
+            ]
+        }
+    },
+    "gwd:object_26398": {
+        "cache": {
+            "typed_models": [
+                [
+                    1126,
+                    22
+                ]
+            ],
+            "adjust_to_terrain": true,
+            "colours": [
+                [
+                    127,
+                    34927
+                ]
+            ]
+        }
+    },
+    "gwd:object_26399": {
+        "cache": {
+            "models": [
+                "gwd:object_26399"
+            ],
+            "size_x": 2,
+            "size_y": 2,
+            "blocks": false,
+            "interactive": 0,
+            "adjust_to_terrain": true
+        }
+    },
+    "gwd:object_26423": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26423",
+                    0
+                ],
+                [
+                    "gwd:object_26423_2",
+                    1
+                ],
+                [
+                    "gwd:object_26423_3",
+                    9
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:object_26424": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26424",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:object_26425": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26425",
+                    0
+                ],
+                [
+                    "gwd:object_26425_2",
+                    9
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:object_26426": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26426",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:object_26427": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26427",
+                    0
+                ],
+                [
+                    "gwd:object_26427_2",
+                    1
+                ],
+                [
+                    "gwd:object_26427_3",
+                    9
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:object_26435": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26435",
+                    0
+                ],
+                [
+                    "gwd:object_26435_2",
+                    1
+                ],
+                [
+                    "gwd:object_26435_3",
+                    9
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:object_26436": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26436",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:object_26437": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26437",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:object_26438": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26438",
+                    0
+                ],
+                [
+                    "gwd:object_26438_2",
+                    9
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:object_26439": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26439",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:object_26440": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26440",
+                    0
+                ],
+                [
+                    "gwd:object_26440_2",
+                    9
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:object_26441": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26441",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:object_26469": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26469",
+                    0
+                ],
+                [
+                    "gwd:object_26469_2",
+                    9
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26470": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26470",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26471": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26471",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26472": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26472",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26473": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26473",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26474": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26474",
+                    0
+                ]
+            ],
+            "blocks": false,
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26475": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26475",
+                    0
+                ]
+            ],
+            "blocks": false,
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26476": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26476",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26477": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26477",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26478": {
+        "cache": {
+            "models": [
+                "gwd:object_26478"
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26479": {
+        "cache": {
+            "models": [
+                "gwd:object_26479"
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26480": {
+        "cache": {
+            "models": [
+                "gwd:object_26480"
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26481": {
+        "cache": {
+            "models": [
+                "gwd:object_26481"
+            ],
+            "blocks": false,
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26482": {
+        "cache": {
+            "models": [
+                "gwd:object_26482"
+            ],
+            "blocks": false,
+            "interactive": 0,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26483": {
+        "cache": {
+            "models": [
+                "gwd:object_26483"
+            ],
+            "blocks": false,
+            "interactive": 0,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26484": {
+        "cache": {
+            "models": [
+                "gwd:object_26484"
+            ],
+            "blocks": false,
+            "interactive": 0,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26485": {
+        "cache": {
+            "models": [
+                "gwd:object_26485"
+            ],
+            "size_x": 2,
+            "size_y": 2,
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26486": {
+        "cache": {
+            "models": [
+                "gwd:object_26486"
+            ],
+            "size_x": 2,
+            "size_y": 2,
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "ambient": 25,
+            "contrast": 25,
+            "map_scene": 11
+        }
+    },
+    "gwd:large_geyser": {
+        "cache": {
+            "name": "Large geyser",
+            "models": [
+                "gwd:large_geyser"
+            ],
+            "size_x": 2,
+            "size_y": 2,
+            "interactive": 1,
+            "animation": "gwd:large_geyser_idle",
+            "ambient": 30,
+            "contrast": 30,
+            "ambient_sound": {
+                "sound": 3087,
+                "distance": 5
+            }
+        }
+    },
+    "gwd:object_26493": {
+        "cache": {
+            "models": [
+                "gwd:object_26493"
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:snowfall": {
+        "cache": {
+            "name": "Snowfall",
+            "models": [
+                "gwd:snowfall"
+            ],
+            "solid": false,
+            "animation": "gwd:snowfall_idle",
+            "ambient": 35,
+            "scale_height": 256
+        }
+    },
+    "gwd:object_26500": {
+        "cache": {
+            "models": [
+                "gwd:object_26500"
+            ],
+            "size_y": 3,
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26501": {
+        "cache": {
+            "models": [
+                "gwd:object_26500"
+            ],
+            "size_y": 3,
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true
+        }
+    },
+    "gwd:big_door": {
+        "cache": {
+            "name": "Big door",
+            "models": [
+                "gwd:big_door"
+            ],
+            "interactive": 1,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "options": [
+                "Open",
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:object_26508": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26508",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "map_scene": 22
+        }
+    },
+    "gwd:object_26509": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26508",
+                    0
+                ]
+            ],
+            "blocks": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true,
+            "map_scene": 22
+        }
+    },
+    "gwd:object_26510": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26510",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "map_scene": 22
+        }
+    },
+    "gwd:object_26511": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26510",
+                    0
+                ]
+            ],
+            "blocks": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true,
+            "map_scene": 22
+        }
+    },
+    "gwd:crate": {
+        "cache": {
+            "name": "Crate",
+            "models": [
+                5256
+            ],
+            "ambient": 25,
+            "options": [
+                "Search",
+                null,
+                null,
+                null,
+                null
+            ],
+            "colours": [
+                [
+                    5417,
+                    5425
+                ],
+                [
+                    5413,
+                    5421
+                ],
+                [
+                    5537,
+                    5417
+                ],
+                [
+                    5532,
+                    5413
+                ],
+                [
+                    5656,
+                    5537
+                ],
+                [
+                    5652,
+                    5532
+                ]
+            ],
+            "scale_x": 100,
+            "scale_height": 100,
+            "scale_y": 100
+        }
+    },
+    "gwd:battering_ram": {
+        "cache": {
+            "name": "Battering ram",
+            "models": [
+                "gwd:battering_ram"
+            ],
+            "size_x": 2,
+            "size_y": 3,
+            "adjust_to_terrain": true
+        }
+    },
+    "gwd:arrow": {
+        "cache": {
+            "name": "Arrow",
+            "models": [
+                "gwd:arrow"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:broken_mast": {
+        "cache": {
+            "name": "Broken mast",
+            "models": [
+                "gwd:broken_mast"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:wheel": {
+        "cache": {
+            "name": "Wheel",
+            "models": [
+                "gwd:wheel"
+            ],
+            "size_x": 2,
+            "size_y": 2,
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:crate_2": {
+        "cache": {
+            "name": "Crate",
+            "models": [
+                "gwd:crate_2"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:crate_3": {
+        "cache": {
+            "name": "Crate",
+            "models": [
+                "gwd:crate_3"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:barrels_4": {
+        "cache": {
+            "name": "Barrels",
+            "models": [
+                "gwd:barrels_4"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:crates_4": {
+        "cache": {
+            "name": "Crates",
+            "models": [
+                "gwd:crates_4"
+            ],
+            "adjust_to_terrain": true,
+            "ambient": 25
+        }
+    },
+    "gwd:frozen_warrior_6": {
+        "cache": {
+            "name": "Frozen warrior",
+            "models": [
+                "gwd:frozen_warrior_6",
+                "gwd:frozen_warrior_6_2"
+            ],
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:frozen_warrior_7": {
+        "cache": {
+            "name": "Frozen warrior",
+            "models": [
+                "gwd:frozen_warrior_7",
+                "gwd:frozen_warrior_7_2"
+            ],
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:frozen_warrior_8": {
+        "cache": {
+            "name": "Frozen warrior",
+            "models": [
+                "gwd:frozen_warrior_8",
+                "gwd:frozen_warrior_8_2"
+            ],
+            "size_x": 2,
+            "size_y": 2,
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:frozen_warrior_9": {
+        "cache": {
+            "name": "Frozen warrior",
+            "models": [
+                "gwd:frozen_warrior_9"
+            ],
+            "size_y": 2,
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:frozen_demon_2": {
+        "cache": {
+            "name": "Frozen demon",
+            "models": [
+                "gwd:frozen_demon_2_2"
+            ],
+            "size_x": 3,
+            "size_y": 3,
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:frozen_orc_3": {
+        "cache": {
+            "name": "Frozen orc",
+            "models": [
+                "gwd:frozen_orc_3"
+            ],
+            "size_y": 2,
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:bandos_altar": {
+        "cache": {
+            "name": "Bandos altar",
+            "models": [
+                "gwd:bandos_altar"
+            ],
+            "size_x": 3,
+            "size_y": 3,
+            "interactive": 1,
+            "ambient": 15,
+            "options": [
+                "Pray",
+                "Teleport",
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:object_26414": {
+        "cache": {
+            "models": [
+                "gwd:object_26414"
+            ],
+            "blocks": false,
+            "interactive": 0,
+            "ambient": 25,
+            "map_scene": 11
+        }
+    },
+    "gwd:object_26459": {
+        "cache": {
+            "models": [
+                "gwd:object_26459"
+            ],
+            "size_y": 3,
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26460": {
+        "cache": {
+            "models": [
+                "gwd:object_26459"
+            ],
+            "size_y": 3,
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true
+        }
+    },
+    "gwd:big_door_2": {
+        "cache": {
+            "name": "Big door",
+            "typed_models": [
+                [
+                    "gwd:big_door_2",
+                    0
+                ]
+            ],
+            "interactive": 1,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "options": [
+                "Bang",
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:object_26463": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26463",
+                    18
+                ]
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "map_scene": 22
+        }
+    },
+    "gwd:door": {
+        "cache": {
+            "name": "Door",
+            "typed_models": [
+                [
+                    "gwd:object_26463",
+                    18
+                ]
+            ],
+            "solid": false,
+            "interactive": 1,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true,
+            "map_scene": 22
+        }
+    },
+    "gwd:object_26465": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26465",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "map_scene": 22
+        }
+    },
+    "gwd:object_26466": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26465",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true,
+            "map_scene": 22
+        }
+    },
+    "gwd:object_26467": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26467",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "map_scene": 22
+        }
+    },
+    "gwd:object_26468": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26467",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true,
+            "map_scene": 22
+        }
+    },
+    "gwd:object_26487": {
+        "cache": {
+            "models": [
+                "gwd:object_26487"
+            ],
+            "size_x": 2,
+            "size_y": 2,
+            "interactive": 0,
+            "animation": "gwd:object_26487_idle",
+            "ambient": 25,
+            "contrast": 25,
+            "shadow": false
+        }
+    },
+    "gwd:object_26488": {
+        "cache": {
+            "models": [
+                "gwd:object_26488"
+            ],
+            "interactive": 0,
+            "animation": "gwd:object_26487_idle",
+            "ambient": 25,
+            "contrast": 25,
+            "shadow": false
+        }
+    },
+    "gwd:object_26489": {
+        "cache": {
+            "models": [
+                "gwd:object_26489"
+            ],
+            "size_x": 2,
+            "size_y": 2,
+            "interactive": 0,
+            "animation": "gwd:object_26487_idle",
+            "ambient": 25,
+            "contrast": 25,
+            "shadow": false
+        }
+    },
+    "gwd:object_26490": {
+        "cache": {
+            "models": [
+                "gwd:object_26490"
+            ],
+            "size_x": 2,
+            "size_y": 2,
+            "interactive": 0,
+            "animation": "gwd:object_26487_idle",
+            "ambient": 25,
+            "contrast": 25,
+            "shadow": false
+        }
+    },
+    "gwd:big_door_3": {
+        "cache": {
+            "name": "Big door",
+            "models": [
+                "gwd:big_door"
+            ],
+            "interactive": 1,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "options": [
+                "Open",
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:object_21804": {
+        "cache": {
+            "typed_models": [
+                [
+                    1105,
+                    22
+                ]
+            ],
+            "interactive": 0,
+            "ambient_sound": {
+                "sound": 2172,
+                "distance": 14
+            }
+        }
+    },
+    "gwd:battle_tower": {
+        "cache": {
+            "name": "Battle tower",
+            "models": [
+                "gwd:battle_tower"
+            ],
+            "size_x": 2,
+            "size_y": 3,
+            "adjust_to_terrain": true
+        }
+    },
+    "gwd:frozen_warrior_10": {
+        "cache": {
+            "name": "Frozen warrior",
+            "models": [
+                "gwd:frozen_warrior_10"
+            ],
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "ambient": 20,
+            "contrast": 20
+        }
+    },
+    "gwd:saradomin_altar": {
+        "cache": {
+            "name": "Saradomin altar",
+            "models": [
+                "gwd:saradomin_altar"
+            ],
+            "size_x": 4,
+            "size_y": 4,
+            "interactive": 1,
+            "ambient": 15,
+            "options": [
+                "Pray",
+                "Teleport",
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:rope": {
+        "cache": {
+            "name": "Rope",
+            "models": [
+                "gwd:rope"
+            ],
+            "interactive": 1,
+            "ambient": 25,
+            "contrast": 25,
+            "options": [
+                "Climb",
+                null,
+                null,
+                null,
+                null
+            ],
+            "map_scene": 7
+        }
+    },
+    "gwd:object_26371": {
+        "cache": {
+            "interactive": 1,
+            "transforms": {
+                "varbit": "gwd:object_26371",
+                "varp": null,
+                "children": [
+                    "gwd:rope_3",
+                    "gwd:rope_4"
+                ]
+            }
+        }
+    },
+    "gwd:object_26375": {
+        "cache": {
+            "interactive": 1,
+            "transforms": {
+                "varbit": "gwd:object_26375",
+                "varp": null,
+                "children": [
+                    "gwd:rope_3",
+                    "gwd:rope_4"
+                ]
+            }
+        }
+    },
+    "gwd:rope_2": {
+        "cache": {
+            "name": "Rope",
+            "models": [
+                "gwd:rope_2"
+            ],
+            "interactive": 1,
+            "ambient": 25,
+            "contrast": 25,
+            "options": [
+                "Climb-down",
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:object_26428": {
+        "cache": {
+            "models": [
+                "gwd:object_26428"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20
+        }
+    },
+    "gwd:object_26429": {
+        "cache": {
+            "models": [
+                "gwd:object_26429"
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20
+        }
+    },
+    "gwd:object_26430": {
+        "cache": {
+            "models": [
+                "gwd:object_26430"
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20
+        }
+    },
+    "gwd:object_26431": {
+        "cache": {
+            "models": [
+                "gwd:object_26431"
+            ],
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 20
+        }
+    },
+    "gwd:frozen_door": {
+        "cache": {
+            "name": "Frozen door",
+            "models": [
+                "gwd:frozen_door"
+            ],
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:frozen_door_2": {
+        "cache": {
+            "name": "Frozen door",
+            "models": [
+                "gwd:frozen_door_2"
+            ],
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:waterfall": {
+        "cache": {
+            "name": "Waterfall",
+            "models": [
+                "gwd:waterfall"
+            ],
+            "size_x": 3,
+            "size_y": 3,
+            "non_flat_shading": true,
+            "animation": "gwd:waterfall_idle",
+            "ambient": 26,
+            "shadow": false
+        }
+    },
+    "gwd:waterfall_2": {
+        "cache": {
+            "name": "Waterfall",
+            "models": [
+                "gwd:waterfall_2"
+            ],
+            "size_x": 3,
+            "size_y": 3,
+            "non_flat_shading": true,
+            "animation": "gwd:waterfall_idle",
+            "ambient": 26,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:waterfall_3": {
+        "cache": {
+            "name": "Waterfall",
+            "models": [
+                "gwd:waterfall_3"
+            ],
+            "size_x": 3,
+            "size_y": 2,
+            "non_flat_shading": true,
+            "animation": "gwd:waterfall_idle",
+            "ambient": 25,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:big_door_4": {
+        "cache": {
+            "name": "Big door",
+            "models": [
+                "gwd:big_door"
+            ],
+            "interactive": 1,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "options": [
+                "Open",
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:object_26512": {
+        "cache": {
+            "models": [
+                "gwd:object_26512"
+            ],
+            "size_y": 3,
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26513": {
+        "cache": {
+            "models": [
+                "gwd:object_26512"
+            ],
+            "size_y": 3,
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true
+        }
+    },
+    "gwd:object_26514": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26514",
+                    0
+                ]
+            ],
+            "blocks": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "map_scene": 22
+        }
+    },
+    "gwd:object_26515": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26514",
+                    0
+                ]
+            ],
+            "blocks": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true,
+            "map_scene": 22
+        }
+    },
+    "gwd:object_26516": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26516",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "map_scene": 22
+        }
+    },
+    "gwd:object_26517": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:object_26516",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true,
+            "map_scene": 22
+        }
+    },
+    "gwd:object_26561": {
+        "cache": {
+            "size_x": 2,
+            "interactive": 1,
+            "transforms": {
+                "varbit": "gwd:object_26371",
+                "varp": null,
+                "children": [
+                    "gwd:rock",
+                    "gwd:rock_2"
+                ]
+            }
+        }
+    },
+    "gwd:object_26562": {
+        "cache": {
+            "size_x": 2,
+            "interactive": 1,
+            "transforms": {
+                "varbit": "gwd:object_26375",
+                "varp": null,
+                "children": [
+                    "gwd:rock_3",
+                    "gwd:rock_4"
+                ]
+            }
+        }
+    },
+    "gwd:zamorak_altar": {
+        "cache": {
+            "name": "Zamorak altar",
+            "models": [
+                "gwd:zamorak_altar"
+            ],
+            "size_x": 4,
+            "size_y": 4,
+            "interactive": 1,
+            "ambient": 15,
+            "options": [
+                "Pray",
+                "Teleport",
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:object_26367": {
+        "cache": {
+            "models": [
+                "gwd:object_26367"
+            ],
+            "size_x": 3,
+            "size_y": 3,
+            "interactive": 0,
+            "adjust_to_terrain": true,
+            "ambient": 25,
+            "contrast": 25,
+            "map_scene": 11
+        }
+    },
+    "gwd:big_hole": {
+        "cache": {
+            "name": "Big hole",
+            "models": [
+                "gwd:big_hole"
+            ],
+            "size_x": 5,
+            "size_y": 5,
+            "interactive": 1,
+            "adjust_to_terrain": true,
+            "animation": "gwd:big_hole_idle",
+            "ambient": 100,
+            "contrast": 20,
+            "shadow": false
+        }
+    },
+    "gwd:object_26389": {
+        "cache": {
+            "models": [
+                "gwd:object_26389"
+            ],
+            "interactive": 0
+        }
+    },
+    "gwd:object_26442": {
+        "cache": {
+            "models": [
+                "gwd:object_26442"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26443": {
+        "cache": {
+            "models": [
+                "gwd:object_26442"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true
+        }
+    },
+    "gwd:object_26444": {
+        "cache": {
+            "models": [
+                "gwd:object_26444"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26445": {
+        "cache": {
+            "models": [
+                "gwd:object_26445"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26446": {
+        "cache": {
+            "models": [
+                "gwd:object_26445"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true
+        }
+    },
+    "gwd:object_26447": {
+        "cache": {
+            "models": [
+                "gwd:object_26447"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26448": {
+        "cache": {
+            "models": [
+                "gwd:object_26448"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26449": {
+        "cache": {
+            "models": [
+                "gwd:object_26448"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true
+        }
+    },
+    "gwd:object_26450": {
+        "cache": {
+            "models": [
+                "gwd:object_26450"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26451": {
+        "cache": {
+            "models": [
+                "gwd:object_26451"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26452": {
+        "cache": {
+            "models": [
+                "gwd:object_26451"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true
+        }
+    },
+    "gwd:object_26453": {
+        "cache": {
+            "models": [
+                "gwd:object_26453"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26454": {
+        "cache": {
+            "models": [
+                "gwd:object_26454"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:object_26455": {
+        "cache": {
+            "models": [
+                "gwd:object_26454"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "mirrored": true
+        }
+    },
+    "gwd:object_26456": {
+        "cache": {
+            "models": [
+                "gwd:object_26456"
+            ],
+            "solid": false,
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25
+        }
+    },
+    "gwd:big_door_5": {
+        "cache": {
+            "name": "Big door",
+            "models": [
+                "gwd:big_door"
+            ],
+            "interactive": 1,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "options": [
+                "Open",
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:ice_bridge": {
+        "cache": {
+            "name": "Ice bridge",
+            "typed_models": [
+                [
+                    "gwd:ice_bridge",
+                    22
+                ]
+            ],
+            "solid": false,
+            "options": [
+                "Climb-off",
+                null,
+                null,
+                null,
+                null
+            ],
+            "shadow": false
+        }
+    },
+    "gwd:rope_3": {
+        "cache": {
+            "name": "Rope",
+            "models": [
+                "gwd:rope_3"
+            ],
+            "interactive": 1
+        }
+    },
+    "gwd:rope_4": {
+        "cache": {
+            "name": "Rope",
+            "models": [
+                "gwd:rope"
+            ],
+            "interactive": 1,
+            "ambient": 25,
+            "contrast": 25,
+            "options": [
+                "Climb-up",
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:rock": {
+        "cache": {
+            "name": "Rock",
+            "models": [
+                "gwd:rock"
+            ],
+            "size_x": 2,
+            "options": [
+                "Tie-rope",
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:rock_2": {
+        "cache": {
+            "name": "Rock",
+            "models": [
+                "gwd:rock_2"
+            ],
+            "size_x": 2,
+            "options": [
+                null,
+                "Climb-down",
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:rock_3": {
+        "cache": {
+            "name": "Rock",
+            "models": [
+                "gwd:rock"
+            ],
+            "size_x": 2,
+            "options": [
+                "Tie-rope",
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    },
+    "gwd:rock_4": {
+        "cache": {
+            "name": "Rock",
+            "models": [
+                "gwd:rock_2"
+            ],
+            "size_x": 2,
+            "options": [
+                null,
+                "Climb-down",
+                null,
+                null,
+                null
+            ]
+        }
+    }
+}
