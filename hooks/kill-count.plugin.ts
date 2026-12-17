@@ -25,6 +25,8 @@ const MAX_KILL_COUNT = 4000;
 const BOSS_DOOR = objectId('gwd:big_door_3')!;
 const STRONGHOLD_DOOR = objectId('gwd:big_door_2')!;
 const HAMMER = findItem('rs:hammer')!.gameId;
+/** The gong the stronghold's door is banged on: sound 71, the same in the 435 cache as in OSRS. */
+const GONG_SOUND = 71;
 const ENTRY_COST = 40;
 /** The walkable overlay with a line of text: Barrows' kill count, its six brothers' heads hidden. */
 const OVERLAY = 24;
@@ -84,13 +86,24 @@ const followerDied: npcDeathActionHandler = ({ npc, killer }) => {
     }
 };
 
-/** Through a door that stands across an east-west way: to the tile on its other side. */
-const through = (player: Player, door: { x: number; y: number; level: number }): Position =>
-    new Position(player.position.x < door.x ? door.x + 1 : door.x - 1, door.y, door.level);
+type Door = { x: number; y: number; level: number; type: number; orientation: number };
+
+/**
+ * Whether a wall door (type 0) stands on its tile's west edge (orientation 0): then its own tile, where a player who
+ * walks up to it stands, is on its east side. A door of type 10 fills its tile, and no one stands on it.
+ */
+const onWestEdge = (door: Door): boolean => door.type === 0 && door.orientation === 0;
+
+/** Whether the player is on a door's east side, which ever kind of door it is. */
+const eastOf = (player: Player, door: Door): boolean => (onWestEdge(door) ? player.position.x >= door.x : player.position.x > door.x);
+
+/** Through a door across an east-west way: to the first tile on its other side. */
+const through = (player: Player, door: Door): Position =>
+    new Position(eastOf(player, door) ? door.x - 1 : onWestEdge(door) ? door.x : door.x + 1, door.y, door.level);
 
 /** Graardor's room is east of his door. */
 const bossDoor: objectInteractionActionHandler = ({ player, object }) => {
-    const goingIn = player.position.x < object.x;
+    const goingIn = !eastOf(player, object);
     if (goingIn && killCount(player) < ENTRY_COST) {
         player.sendMessage(
             `This door is locked by the power of Bandos! You will need to collect the essence of at least ${ENTRY_COST} of his followers before the door will open.`,
@@ -107,10 +120,15 @@ const bossDoor: objectInteractionActionHandler = ({ player, object }) => {
 
 /** The stronghold is west of its door; the main cavern, where the rope comes down, east. */
 const strongholdDoor: objectInteractionActionHandler = ({ player, object }) => {
-    const goingIn = player.position.x > object.x;
+    const goingIn = eastOf(player, object);
     if (goingIn && (!player.inventory.has(HAMMER) || player.skills.strength.level < 70)) {
         player.sendMessage('You need a hammer and 70 Strength to bang this door open.');
         return;
+    }
+    // Live, the gong rings three ticks after the hammer's swing (7214, later than the build we import): the ring and
+    // the step, at once
+    if (goingIn) {
+        player.playSound(GONG_SOUND, 1, 0);
     }
     player.teleport(through(player, object));
 };

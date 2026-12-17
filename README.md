@@ -51,5 +51,9 @@ Stand-ins, awaiting measured values:
   id, the shooter's tile and size, the target's tile, the start and end heights, the start and end cycles, the
   slope and the start distance (all in MAP_PROJANIM), and for launch and impact graphics the id, height and delay
   (the NPC's and player's spot anim masks).
-- **Sounds.** None are sent: the captures name every attack, death and impact sound, but they are OSRS synth ids
-  and this game has no mod kind for sound effects yet (MODS-PLAN M8).
+- **Sounds.** OSRS's old sound ids are the 435's: the captured sounds the 435 cache holds byte for byte play by
+  id (the goblins' attack 469 for Strongstack, the hobgoblin and the goblins; the sergeants' death 471; the ogre's
+  448; the orks' 648; the miss 227 for Graardor's rock and Steelwill; Earth Wave's 134, 135 and 227 for the
+  spiritual mage; the gong 71 at the stronghold's door). GWD's own sounds (3838, 3841, 3843, 3868, 3871, 3873,
+  3889: Graardor's swing, smash and death, Steelwill's blast, Grimspike's axe) came after the 435 and are not in its
+  cache, so those stay silent until new sounds can be imported (MODS-PLAN M8).

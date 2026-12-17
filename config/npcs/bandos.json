@@ -56,7 +56,8 @@
                     "min_hit": 15,
                     "hit_delay": 2,
                     "impact": 160,
-                    "miss_impact": 85
+                    "miss_impact": 85,
+                    "miss_sound": 227
                 }
             ]
         },
@@ -351,7 +352,11 @@
             "attack_type": "crush",
             "aggressive": true,
             "max_range": 12,
-            "aggression_radius": 15
+            "aggression_radius": 15,
+            "sounds": {
+                "attack": 469,
+                "death": 471
+            }
         },
         "animations": {
             "attack": "gwd:sergeant_attack",
@@ -409,10 +414,14 @@
                     "projectile": {
                         "launch": "gwd:sergeant_steelwill_launch",
                         "travel": "gwd:sergeant_steelwill_projectile"
-                    }
+                    },
+                    "miss_sound": 227
                 }
             ],
-            "aggression_radius": 15
+            "aggression_radius": 15,
+            "sounds": {
+                "death": 471
+            }
         },
         "animations": {
             "attack": "gwd:sergeant_steelwill_attack",
@@ -473,7 +482,10 @@
                     }
                 }
             ],
-            "aggression_radius": 15
+            "aggression_radius": 15,
+            "sounds": {
+                "death": 471
+            }
         },
         "animations": {
             "attack": "gwd:sergeant_grimspike_attack",
@@ -520,7 +532,10 @@
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
-            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
+            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"],
+            "sounds": {
+                "attack": 448
+            }
         },
         "animations": {
             "attack": 359,
@@ -712,7 +727,10 @@
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
-            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
+            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"],
+            "sounds": {
+                "attack": 469
+            }
         },
         "animations": {
             "attack": 164,
@@ -928,7 +946,10 @@
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
-            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
+            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"],
+            "sounds": {
+                "attack": 648
+            }
         },
         "animations": {
             "attack": "gwd:ork_attack",
@@ -976,7 +997,10 @@
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
-            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
+            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"],
+            "sounds": {
+                "attack": 648
+            }
         },
         "animations": {
             "attack": "gwd:ork_attack",
@@ -1024,7 +1048,10 @@
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
-            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
+            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"],
+            "sounds": {
+                "attack": 648
+            }
         },
         "animations": {
             "attack": "gwd:ork_attack",
@@ -1072,7 +1099,10 @@
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
-            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
+            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"],
+            "sounds": {
+                "attack": 648
+            }
         },
         "animations": {
             "attack": "gwd:ork_attack",
@@ -1120,7 +1150,10 @@
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
-            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
+            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"],
+            "sounds": {
+                "attack": 469
+            }
         },
         "animations": {
             "attack": "gwd:goblin_armed_attack",
@@ -1168,7 +1201,10 @@
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
-            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
+            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"],
+            "sounds": {
+                "attack": 469
+            }
         },
         "animations": {
             "attack": "gwd:goblin_armed_attack",
@@ -1264,7 +1300,10 @@
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
-            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
+            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"],
+            "sounds": {
+                "attack": 469
+            }
         },
         "animations": {
             "attack": "gwd:goblin_spear_attack",
@@ -1312,7 +1351,10 @@
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
-            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
+            "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"],
+            "sounds": {
+                "attack": 469
+            }
         },
         "animations": {
             "attack": "gwd:goblin_armed_attack",
