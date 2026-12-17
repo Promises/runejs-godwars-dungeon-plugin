@@ -28,7 +28,7 @@
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
-            "aggression_radius": 8,
+            "aggression_radius": 15,
             "max_range": 12,
             "attacks": [
                 {
@@ -43,7 +43,11 @@
                     "area": 10,
                     "max_hit": 35,
                     "weight": 1,
-                    "animation": "gwd:general_graardor_smash"
+                    "animation": "gwd:general_graardor_smash",
+                    "projectile": {
+                        "travel": "gwd:general_graardor_projectile"
+                    },
+                    "impact": "gwd:general_graardor_impact"
                 }
             ]
         },
@@ -302,7 +306,8 @@
             }
         ],
         "metadata": {
-            "drop_rates": "Old School RuneScape today: oldschool.runescape.wiki/w/General_Graardor, read 2026-12-17 (the operator's choice). Left out, not in this game: frozen key piece, loop and tooth halves of key, brimstone key, elite clue, long and curved bone, the pet."
+            "drop_rates": "Old School RuneScape today: oldschool.runescape.wiki/w/General_Graardor, read 2026-12-17 (the operator's choice). Left out, not in this game: frozen key piece, loop and tooth halves of key, brimstone key, elite clue, long and curved bone, the pet.",
+            "stats": "OSRS wiki pages, the 2007 game, read 2026-12-17; their 2025 elemental weaknesses left out. Animation and graphic ids by their Jagex names (RuneLite's game values)."
         }
     },
     "gwd:sergeant_strongstack": {
@@ -332,7 +337,8 @@
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
-            "max_range": 12
+            "max_range": 12,
+            "aggression_radius": 15
         },
         "animations": {
             "attack": "gwd:sergeant_attack",
@@ -381,12 +387,18 @@
                     "type": "magic",
                     "attack_range": 10,
                     "max_hit": 15,
-                    "animation": "gwd:sergeant_steelwill_cast"
+                    "animation": "gwd:sergeant_attack",
+                    "projectile": {
+                        "launch": "gwd:sergeant_steelwill_launch",
+                        "travel": "gwd:sergeant_steelwill_projectile"
+                    },
+                    "impact": "gwd:sergeant_steelwill_impact"
                 }
-            ]
+            ],
+            "aggression_radius": 15
         },
         "animations": {
-            "attack": "gwd:sergeant_steelwill_cast",
+            "attack": "gwd:sergeant_attack",
             "defend": "gwd:sergeant_block",
             "death": "gwd:sergeant_death"
         },
@@ -432,12 +444,17 @@
                 {
                     "type": "ranged",
                     "attack_range": 8,
-                    "animation": "gwd:sergeant_grimspike_shot"
+                    "animation": "gwd:sergeant_attack",
+                    "projectile": {
+                        "launch": "gwd:sergeant_grimspike_launch",
+                        "travel": "gwd:sergeant_grimspike_projectile"
+                    }
                 }
-            ]
+            ],
+            "aggression_radius": 15
         },
         "animations": {
-            "attack": "gwd:sergeant_grimspike_shot",
+            "attack": "gwd:sergeant_attack",
             "defend": "gwd:sergeant_block",
             "death": "gwd:sergeant_death"
         },
@@ -523,8 +540,8 @@
             "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
         },
         "animations": {
-            "attack": 2937,
-            "defend": 2933,
+            "attack": 2930,
+            "defend": 2937,
             "death": 2938
         },
         "drop_table": [
@@ -567,8 +584,8 @@
             "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
         },
         "animations": {
-            "attack": "gwd:cyclops_attack",
-            "defend": "gwd:cyclops_block",
+            "attack": 4652,
+            "defend": 4651,
             "death": "gwd:cyclops_death"
         },
         "drop_table": [
@@ -611,8 +628,8 @@
             "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
         },
         "animations": {
-            "attack": "gwd:cyclops_attack",
-            "defend": "gwd:cyclops_block",
+            "attack": 4652,
+            "defend": 4651,
             "death": "gwd:cyclops_death"
         },
         "drop_table": [
@@ -656,7 +673,7 @@
         },
         "animations": {
             "attack": 163,
-            "defend": 164,
+            "defend": 165,
             "death": 167
         },
         "drop_table": [
@@ -699,9 +716,9 @@
             "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
         },
         "animations": {
-            "attack": 401,
-            "defend": 424,
-            "death": 836
+            "attack": "gwd:ork_attack",
+            "defend": "gwd:ork_block",
+            "death": "gwd:ork_death"
         },
         "drop_table": [
             {
@@ -743,12 +760,22 @@
             "attack_type": "ranged",
             "aggressive": true,
             "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"],
-            "attack_range": 7
+            "attack_range": 7,
+            "attacks": [
+                {
+                    "type": "ranged",
+                    "attack_range": 7,
+                    "animation": "gwd:spiritual_ranger_attack",
+                    "projectile": {
+                        "travel": "gwd:spiritual_ranger_projectile"
+                    }
+                }
+            ]
         },
         "animations": {
-            "attack": 426,
-            "defend": 424,
-            "death": 836
+            "attack": "gwd:spiritual_ranger_attack",
+            "defend": "gwd:ork_block",
+            "death": "gwd:ork_death"
         },
         "drop_table": [
             {
@@ -795,14 +822,14 @@
                     "type": "magic",
                     "attack_range": 10,
                     "max_hit": 17,
-                    "animation": 711
+                    "animation": "gwd:spiritual_mage_attack"
                 }
             ]
         },
         "animations": {
-            "attack": 711,
-            "defend": 424,
-            "death": 836
+            "attack": "gwd:spiritual_mage_attack",
+            "defend": "gwd:ork_block",
+            "death": "gwd:ork_death"
         },
         "drop_table": [
             {
@@ -1080,12 +1107,12 @@
     },
     "gwd:goblin_3": {
         "killable": true,
-        "respawn_time": 60,
+        "respawn_time": 80,
         "skills": {
-            "hitpoints": 15,
-            "attack": 12,
+            "hitpoints": 3,
+            "attack": 15,
             "strength": 6,
-            "defence": 13,
+            "defence": 19,
             "magic": 1,
             "ranged": 1
         },
@@ -1104,7 +1131,7 @@
         "combat": {
             "type": "melee",
             "attack_type": "crush",
-            "aggressive": true,
+            "aggressive": false,
             "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
         },
         "animations": {
@@ -1152,9 +1179,9 @@
             "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
         },
         "animations": {
-            "attack": "gwd:goblin_attack",
-            "defend": "gwd:goblin_block",
-            "death": "gwd:goblin_death"
+            "attack": "gwd:goblin_spear_attack",
+            "defend": "gwd:goblin_spear_block",
+            "death": "gwd:goblin_spear_death"
         },
         "drop_table": [
             {
