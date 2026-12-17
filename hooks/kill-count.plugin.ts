@@ -3,7 +3,7 @@ import type { areaLeaveActionHandler } from '@engine/action/pipe/area-leave.acti
 import type { npcDeathActionHandler } from '@engine/action/pipe/npc-death.action';
 import type { objectInteractionActionHandler } from '@engine/action/pipe/object-interaction.action';
 import type { playerInitActionHandler } from '@engine/action/pipe/player-init.action';
-import { findItem, findNpc, objectId } from '@engine/config/config-handler';
+import { findItem, findNpc } from '@engine/config/config-handler';
 import type { Player } from '@engine/world/actor/player/player';
 import { isPlayer } from '@engine/world/actor/util';
 import { Position } from '@engine/world/position';
@@ -22,8 +22,6 @@ const GRAARDOR_KILLS = 'gwd:general_graardor_kills';
 /** Graardor and his bodyguards count as followers do. */
 const BOSSES = new Set([GRAARDOR, 'gwd:sergeant_strongstack', 'gwd:sergeant_steelwill', 'gwd:sergeant_grimspike']);
 const MAX_KILL_COUNT = 4000;
-const BOSS_DOOR = objectId('gwd:big_door_3')!;
-const STRONGHOLD_DOOR = objectId('gwd:big_door_2')!;
 const HAMMER = findItem('rs:hammer')!.gameId;
 /** The gong the stronghold's door is banged on: sound 71, the same in the 435 cache as in OSRS. */
 const GONG_SOUND = 71;
@@ -140,7 +138,7 @@ export default {
         { type: 'player_init', handler: loggedIn },
         { type: 'area_leave', areas: DUNGEON, handler: leave },
         { type: 'npc_death', handler: followerDied },
-        { type: 'object_interaction', objectIds: BOSS_DOOR, options: 'open', walkTo: true, handler: bossDoor },
-        { type: 'object_interaction', objectIds: STRONGHOLD_DOOR, options: 'bang', walkTo: true, handler: strongholdDoor },
+        { type: 'object_interaction', objectIds: 'gwd:big_door_3', options: 'open', walkTo: true, handler: bossDoor },
+        { type: 'object_interaction', objectIds: 'gwd:big_door_2', options: 'bang', walkTo: true, handler: strongholdDoor },
     ],
 };

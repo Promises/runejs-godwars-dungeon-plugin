@@ -12,7 +12,6 @@ import { Position } from '@engine/world/position';
  */
 const HOLE = objectId('gwd:hole')!;
 const ROPED_HOLE = objectId('gwd:hole_2')!;
-const ROPE_UP = objectId('gwd:rope')!;
 const ROPE = findItem('rs:rope')!.gameId;
 /**
  * Where the hole stands on the 435's Trollheim (config/scenery-spawns/trollheim.json): at the foot of the mountain,
@@ -61,10 +60,10 @@ const remember: playerInitActionHandler = ({ player }) => {
 export default {
     pluginId: 'gwd:entrance',
     hooks: [
-        { type: 'object_interaction', objectIds: HOLE, options: 'tie-rope', walkTo: true, handler: onHole },
-        { type: 'item_on_object', objectIds: HOLE, itemIds: ROPE, walkTo: true, handler: ropeOnHole },
-        { type: 'object_interaction', objectIds: ROPED_HOLE, options: 'climb-down', walkTo: true, handler: climbDown },
-        { type: 'object_interaction', objectIds: ROPE_UP, options: 'climb', walkTo: true, handler: climbUp },
+        { type: 'object_interaction', objectIds: 'gwd:hole', options: 'tie-rope', walkTo: true, handler: onHole },
+        { type: 'item_on_object', objectIds: 'gwd:hole', itemIds: 'rs:rope', walkTo: true, handler: ropeOnHole },
+        { type: 'object_interaction', objectIds: 'gwd:hole_2', options: 'climb-down', walkTo: true, handler: climbDown },
+        { type: 'object_interaction', objectIds: 'gwd:rope', options: 'climb', walkTo: true, handler: climbUp },
         { type: 'player_init', handler: remember },
     ],
 };
