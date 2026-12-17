@@ -1107,12 +1107,12 @@
     },
     "gwd:goblin_3": {
         "killable": true,
-        "respawn_time": 80,
+        "respawn_time": 60,
         "skills": {
-            "hitpoints": 3,
-            "attack": 15,
+            "hitpoints": 15,
+            "attack": 12,
             "strength": 6,
-            "defence": 19,
+            "defence": 13,
             "magic": 1,
             "ranged": 1
         },
@@ -1131,7 +1131,7 @@
         "combat": {
             "type": "melee",
             "attack_type": "crush",
-            "aggressive": false,
+            "aggressive": true,
             "peaceful_to_wearers": ["gwd:bandos_chestplate", "gwd:bandos_tassets", "gwd:bandos_boots"]
         },
         "animations": {
