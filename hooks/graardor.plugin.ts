@@ -7,7 +7,7 @@ import { Position } from '@engine/world/position';
 import { isDying } from '@plugins/combat/core/combat-state';
 
 /**
- * General Graardor's room (GWD-RESEARCH.md, from live captures and the wiki): his bodyguards that are dead when he
+ * General Graardor's room (from live captures and the wiki, see the README): his bodyguards that are dead when he
  * respawns come back with him, and while no player is in his room his health and stats are restored.
  */
 const GRAARDOR = 'gwd:general_graardor';

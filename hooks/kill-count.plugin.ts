@@ -9,7 +9,7 @@ import { isPlayer } from '@engine/world/actor/util';
 import { Position } from '@engine/world/position';
 
 /**
- * Bandos kill count (MODS-PLAN.md section 6, the operator's rules; GWD-RESEARCH.md for the game's): each Bandos
+ * Bandos kill count (the operator's rules; the game's from live captures and the wiki, see the README): each Bandos
  * follower a player kills adds one, and Graardor and his bodyguards too, up to 4,000, shown on the game view while
  * they are in the dungeon. Leaving the dungeon resets it; logging out inside keeps it. Graardor's door takes 40 of it
  * to go in, and lets anyone out; each of his deaths adds to the killer's own General Graardor kill count. The

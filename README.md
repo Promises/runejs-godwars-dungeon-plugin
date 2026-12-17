@@ -5,9 +5,9 @@ mods/gwd/selection.json --write`; `--check` proves the folder is what a re-impor
 source's SHA-256s and every key's source number. It needs the newer sequence format (`requires` in mod.json), so a
 server on the 435 format leaves it out.
 
-How the fights go comes from `research/GWD-RESEARCH.md` (rune-js-research, 2026-12-17): live OSRS packet captures
-from rsprox.net's database, with the OSRS wiki and other servers where no capture shows it. Its numbered list of
-where this mod differed is what the config and hooks now follow, except as noted below.
+How the fights go comes from live OSRS packet captures in rsprox.net's database (submissions 3282 and 3279 from
+Grid Master, 1463 from an ordinary world; decoded 2026-12-17), with the OSRS wiki and other open-source servers where
+no capture shows it. The config and hooks follow them, except as noted below.
 
 What is ours, not the import's:
 
@@ -37,14 +37,13 @@ What is ours, not the import's:
   player through at once.
 - Graardor and his sergeants go for anyone in his room (an aggression radius of 15, ours); the whole dungeon is
   multi-way (`config/combat-areas`), as in OSRS.
-- Respawns: Graardor 150 (wiki); followers 25, goblins 60, orks and spirituals 30 (inferred from captures, see the
-  research); sergeants 150 on their own (ours), or with Graardor.
+- Respawns: Graardor 150 (wiki); followers 25, goblins 60, orks and spirituals 30 (inferred from the captures'
+  Grid Master timings, about a third of an ordinary world's); sergeants 150 on their own (ours), or with Graardor.
 
 Stand-ins, awaiting measured values:
 
 - **Projectile flights and launch heights.** Each NPC projectile still flies on the engine's one arrow profile, and
-  launch graphics play at the engine's heights, until per-attack profiles land (rune-js-combat). The captures in the
-  research give the values to fill in then (start and end height, start cycle, end cycle per tile, slope, start
+  launch graphics play at the engine's heights, until per-attack profiles land in the engine. The captures give the values to fill in then (start and end height, start cycle, end cycle per tile, slope, start
   distance; launch heights 30 for Graardor's and Steelwill's, 0 for Grimspike's). Until then the 2004scape analogues
   stand: an arrow for Grimspike's axe and the spiritual ranger, a spell for Steelwill, the closest fit for
   Graardor's rock. A RuneLite recording on live OSRS that replaces any of them needs, per projectile: its spot anim
@@ -56,4 +55,5 @@ Stand-ins, awaiting measured values:
   448; the orks' 648; the miss 227 for Graardor's rock and Steelwill; Earth Wave's 134, 135 and 227 for the
   spiritual mage; the gong 71 at the stronghold's door). GWD's own sounds (3838, 3841, 3843, 3868, 3871, 3873,
   3889: Graardor's swing, smash and death, Steelwill's blast, Grimspike's axe) came after the 435 and are not in its
-  cache, so those stay silent until new sounds can be imported (MODS-PLAN M8).
+  cache, so those stay silent until new sounds can be imported (sound effects are not yet a kind a mod
+  brings).
