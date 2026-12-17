@@ -44,7 +44,17 @@
                     "animation": "gwd:general_graardor_smash",
                     "projectile": {
                         "launch": "gwd:general_graardor_spot",
-                        "travel": "gwd:general_graardor_projectile"
+                        "travel": "gwd:general_graardor_projectile",
+                        "profile": {
+                            "start_height": 0,
+                            "end_height": 0,
+                            "delay": 31,
+                            "length": 29,
+                            "step": 5,
+                            "slope": [8, 23],
+                            "offset": 200,
+                            "launch_height": 30
+                        }
                     },
                     "attack_range": 1,
                     "area": {
@@ -54,12 +64,12 @@
                         "height": 23
                     },
                     "min_hit": 15,
-                    "hit_delay": 2,
                     "impact": 160,
                     "miss_impact": 85,
                     "miss_sound": 227
                 }
-            ]
+            ],
+            "projectile_origin": "centre"
         },
         "animations": {
             "attack": "gwd:general_graardor_attack",
@@ -413,7 +423,17 @@
                     "animation": "gwd:sergeant_steelwill_attack",
                     "projectile": {
                         "launch": "gwd:sergeant_steelwill_launch",
-                        "travel": "gwd:sergeant_steelwill_projectile"
+                        "travel": "gwd:sergeant_steelwill_projectile",
+                        "profile": {
+                            "start_height": 22,
+                            "end_height": 31,
+                            "delay": 30,
+                            "length": 16,
+                            "step": 10,
+                            "slope": 16,
+                            "offset": 64,
+                            "launch_height": 30
+                        }
                     },
                     "miss_sound": 227
                 }
@@ -421,7 +441,8 @@
             "aggression_radius": 15,
             "sounds": {
                 "death": 471
-            }
+            },
+            "projectile_origin": "centre"
         },
         "animations": {
             "attack": "gwd:sergeant_steelwill_attack",
@@ -478,14 +499,25 @@
                     "animation": "gwd:sergeant_grimspike_attack",
                     "projectile": {
                         "launch": "gwd:sergeant_grimspike_launch",
-                        "travel": "gwd:sergeant_grimspike_projectile"
+                        "travel": "gwd:sergeant_grimspike_projectile",
+                        "profile": {
+                            "start_height": 30,
+                            "end_height": 36,
+                            "delay": 30,
+                            "length": 16,
+                            "step": 5,
+                            "slope": 15,
+                            "offset": 11,
+                            "launch_height": 0
+                        }
                     }
                 }
             ],
             "aggression_radius": 15,
             "sounds": {
                 "death": 471
-            }
+            },
+            "projectile_origin": "centre"
         },
         "animations": {
             "attack": "gwd:sergeant_grimspike_attack",
@@ -836,10 +868,20 @@
                     "attack_range": 7,
                     "animation": "gwd:spiritual_ranger_attack",
                     "projectile": {
-                        "travel": "gwd:spiritual_ranger_projectile"
+                        "travel": "gwd:spiritual_ranger_projectile",
+                        "profile": {
+                            "start_height": 40,
+                            "end_height": 36,
+                            "delay": 52,
+                            "length": -6,
+                            "step": 5,
+                            "slope": 15,
+                            "offset": 11
+                        }
                     }
                 }
-            ]
+            ],
+            "projectile_origin": "centre"
         },
         "animations": {
             "attack": "gwd:spiritual_ranger_attack",
@@ -896,9 +938,23 @@
                     "attack_range": 10,
                     "max_hit": 17,
                     "animation": "gwd:spiritual_mage_attack",
-                    "spell": "rs:earth_wave"
+                    "spell": "rs:earth_wave",
+                    "projectile": {
+                        "profile": {
+                            "start_height": 22,
+                            "end_height": 31,
+                            "delay": 51,
+                            "length": -5,
+                            "step": 10,
+                            "slope": 16,
+                            "offset": 64,
+                            "launch_height": 45,
+                            "launch_delay": 21
+                        }
+                    }
                 }
-            ]
+            ],
+            "projectile_origin": "centre"
         },
         "animations": {
             "attack": "gwd:spiritual_mage_attack",
