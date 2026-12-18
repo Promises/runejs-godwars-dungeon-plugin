@@ -332,7 +332,8 @@
                 "id": 2215,
                 "name": "GODWARS_BANDOS_AVATAR"
             }
-        }
+        },
+        "block_walk": "none"
     },
     "gwd:sergeant_strongstack": {
         "killable": true,
@@ -384,7 +385,8 @@
                 "id": 2216,
                 "name": "GODWARS_SERGEANT_GOBLIN1"
             }
-        }
+        },
+        "block_walk": "none"
     },
     "gwd:sergeant_steelwill": {
         "killable": true,
@@ -460,7 +462,8 @@
                 "id": 2217,
                 "name": "GODWARS_SERGEANT_GOBLIN2"
             }
-        }
+        },
+        "block_walk": "none"
     },
     "gwd:sergeant_grimspike": {
         "killable": true,
@@ -535,7 +538,8 @@
                 "id": 2218,
                 "name": "GODWARS_SERGEANT_GOBLIN3"
             }
-        }
+        },
+        "block_walk": "none"
     },
     "gwd:ogre": {
         "killable": true,
