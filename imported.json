@@ -90,6 +90,17 @@
             "sergeant_grimspike_projectile": 1220,
             "spiritual_ranger_projectile": 1197,
             "general_graardor_spot": 1203
+        },
+        "sounds": {
+            "godwars_bandos_avatar_attack": 3871,
+            "godwars_bandos_avatar_death": 3838,
+            "godwars_bandos_avatar_punch": 3843,
+            "godwars_avatar_clang_and_bang": 3889,
+            "godwars_avatar_footsteps": 3834,
+            "godwars_avatar_fall": 3859,
+            "godwars_bandos_magic_cast": 3868,
+            "godwars_bandos_magic_impact": 3873,
+            "godwars_axe_throw": 3841
         }
     },
     "imported": {
@@ -635,6 +646,17 @@
         },
         "varps": {
             "gwd:object_26371": 1048
+        },
+        "sounds": {
+            "gwd:godwars_avatar_clang_and_bang": 3889,
+            "gwd:godwars_avatar_fall": 3859,
+            "gwd:godwars_avatar_footsteps": 3834,
+            "gwd:godwars_axe_throw": 3841,
+            "gwd:godwars_bandos_avatar_attack": 3871,
+            "gwd:godwars_bandos_avatar_death": 3838,
+            "gwd:godwars_bandos_avatar_punch": 3843,
+            "gwd:godwars_bandos_magic_cast": 3868,
+            "gwd:godwars_bandos_magic_impact": 3873
         }
     },
     "shared": {

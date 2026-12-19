@@ -46,12 +46,13 @@ from 8 to 23 per rock, as live), its launch graphic at the captured height and d
 whole ticks, so Graardor's rock hurts two ticks after the throw at an adjacent target, as captured; for farther
 ones floor(end / 30) is inference, no capture measured it.
 
-Still a stand-in:
-
-- **Sounds.** OSRS's old sound ids are the 435's: the captured sounds the 435 cache holds byte for byte play by
-  id (the goblins' attack 469 for Strongstack, the hobgoblin and the goblins; the sergeants' death 471; the ogre's
-  448; the orks' 648; the miss 227 for Graardor's rock and Steelwill; Earth Wave's 134, 135 and 227 for the
-  spiritual mage; the gong 71 at the stronghold's door). GWD's own sounds (3838, 3841, 3843, 3868, 3871, 3873,
-  3889: Graardor's swing, smash and death, Steelwill's blast, Grimspike's axe) came after the 435 and are not in its
-  cache, so those stay silent until new sounds can be imported (sound effects are not yet a kind a mod
-  brings).
+Sounds, as captured. OSRS's old sound ids are the 435's: the captured sounds the 435 cache holds byte for byte play
+by id (the goblins' attack 469 for Strongstack, the hobgoblin and the goblins; the sergeants' death 471; the ogre's
+448; the orks' 648; the miss 227 for Graardor's rock and Steelwill; Earth Wave's 134, 135 and 227 for the spiritual
+mage; the gong 71 at the stronghold's door). GWD's own came after the 435 and come with the mod (`cache/sounds`,
+OSRS 26's bytes, keyed by their Jagex names, `selection.json`'s `sounds`): Graardor's punch with his melee
+(`godwars_bandos_avatar_attack`, 3871, none with his smash, as captured) and his death (`godwars_bandos_avatar_death`,
+3838); Steelwill's cast and impact (`godwars_bandos_magic_cast`, 3868, and `godwars_bandos_magic_impact`, 3873, on a
+hit); Grimspike's and the spiritual ranger's axe (`godwars_axe_throw`, 3841). Graardor's sequences keep their frame
+sounds (his footsteps 3834, punch 3843, smash 3889, fall 3859), which a client with the newer sequence format may
+play. The captures send the sergeants' cast and axe as area sounds on their tile; ours go to the player they strike.

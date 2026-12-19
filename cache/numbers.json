@@ -541,5 +541,16 @@
     },
     "varps": {
         "object_26371": 1048
+    },
+    "sounds": {
+        "godwars_avatar_clang_and_bang": 3889,
+        "godwars_avatar_fall": 3859,
+        "godwars_avatar_footsteps": 3834,
+        "godwars_axe_throw": 3841,
+        "godwars_bandos_avatar_attack": 3871,
+        "godwars_bandos_avatar_death": 3838,
+        "godwars_bandos_avatar_punch": 3843,
+        "godwars_bandos_magic_cast": 3868,
+        "godwars_bandos_magic_impact": 3873
     }
 }

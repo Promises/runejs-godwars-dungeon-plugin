@@ -35,7 +35,8 @@
                     "type": "melee",
                     "attack_type": "crush",
                     "weight": 2,
-                    "animation": "gwd:general_graardor_attack"
+                    "animation": "gwd:general_graardor_attack",
+                    "sound": "gwd:godwars_bandos_avatar_attack"
                 },
                 {
                     "type": "ranged",
@@ -69,7 +70,10 @@
                     "miss_sound": 227
                 }
             ],
-            "projectile_origin": "centre"
+            "projectile_origin": "centre",
+            "sounds": {
+                "death": "gwd:godwars_bandos_avatar_death"
+            }
         },
         "animations": {
             "attack": "gwd:general_graardor_attack",
@@ -423,6 +427,7 @@
                     "attack_range": 10,
                     "max_hit": 15,
                     "animation": "gwd:sergeant_steelwill_attack",
+                    "sound": "gwd:godwars_bandos_magic_cast",
                     "projectile": {
                         "launch": "gwd:sergeant_steelwill_launch",
                         "travel": "gwd:sergeant_steelwill_projectile",
@@ -437,7 +442,8 @@
                             "launch_height": 30
                         }
                     },
-                    "miss_sound": 227
+                    "miss_sound": 227,
+                    "impact_sound": "gwd:godwars_bandos_magic_impact"
                 }
             ],
             "aggression_radius": 15,
@@ -500,6 +506,7 @@
                     "type": "ranged",
                     "attack_range": 10,
                     "animation": "gwd:sergeant_grimspike_attack",
+                    "sound": "gwd:godwars_axe_throw",
                     "projectile": {
                         "launch": "gwd:sergeant_grimspike_launch",
                         "travel": "gwd:sergeant_grimspike_projectile",
@@ -871,6 +878,7 @@
                     "type": "ranged",
                     "attack_range": 7,
                     "animation": "gwd:spiritual_ranger_attack",
+                    "sound": "gwd:godwars_axe_throw",
                     "projectile": {
                         "travel": "gwd:spiritual_ranger_projectile",
                         "profile": {
