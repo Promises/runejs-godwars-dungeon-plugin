@@ -25,6 +25,7 @@
             "ranged": 90
         },
         "combat": {
+            "death_ticks": 8,
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
@@ -363,6 +364,7 @@
             "ranged": 0
         },
         "combat": {
+            "death_ticks": 4,
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
@@ -417,6 +419,7 @@
             "ranged": 0
         },
         "combat": {
+            "death_ticks": 4,
             "type": "magic",
             "aggressive": true,
             "max_range": 12,
@@ -497,6 +500,7 @@
             "ranged": 0
         },
         "combat": {
+            "death_ticks": 4,
             "type": "ranged",
             "aggressive": true,
             "max_range": 12,
@@ -818,6 +822,7 @@
             "ranged": 13
         },
         "combat": {
+            "death_ticks": 5,
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
@@ -868,6 +873,7 @@
             "ranged": 13
         },
         "combat": {
+            "death_ticks": 5,
             "type": "ranged",
             "attack_type": "ranged",
             "aggressive": true,
@@ -939,6 +945,7 @@
             "ranged": 13
         },
         "combat": {
+            "death_ticks": 5,
             "type": "magic",
             "attack_type": "magic",
             "aggressive": true,
@@ -1011,6 +1018,7 @@
             "ranged": 13
         },
         "combat": {
+            "death_ticks": 5,
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
@@ -1062,6 +1070,7 @@
             "ranged": 13
         },
         "combat": {
+            "death_ticks": 5,
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
@@ -1113,6 +1122,7 @@
             "ranged": 13
         },
         "combat": {
+            "death_ticks": 5,
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
@@ -1164,6 +1174,7 @@
             "ranged": 13
         },
         "combat": {
+            "death_ticks": 5,
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
@@ -1215,6 +1226,7 @@
             "ranged": 0
         },
         "combat": {
+            "death_ticks": 5,
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
@@ -1266,6 +1278,7 @@
             "ranged": 0
         },
         "combat": {
+            "death_ticks": 5,
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
@@ -1317,6 +1330,7 @@
             "ranged": 0
         },
         "combat": {
+            "death_ticks": 4,
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
@@ -1365,6 +1379,7 @@
             "ranged": 0
         },
         "combat": {
+            "death_ticks": 5,
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
@@ -1416,6 +1431,7 @@
             "ranged": 0
         },
         "combat": {
+            "death_ticks": 5,
             "type": "melee",
             "attack_type": "crush",
             "aggressive": true,
