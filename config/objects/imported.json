@@ -2421,6 +2421,31 @@
             ]
         }
     },
+    "gwd:object_26506": {
+        "cache": {
+            "models": [
+                596
+            ],
+            "interactive": 0,
+            "scale_x": 1,
+            "scale_y": 1
+        }
+    },
+    "gwd:object_26507": {
+        "cache": {
+            "typed_models": [
+                [
+                    "gwd:big_door",
+                    0
+                ]
+            ],
+            "interactive": 0,
+            "non_flat_shading": true,
+            "ambient": 25,
+            "contrast": 25,
+            "map_scene": 22
+        }
+    },
     "gwd:rope_3": {
         "cache": {
             "name": "Rope",

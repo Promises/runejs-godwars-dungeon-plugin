@@ -3,10 +3,12 @@ import type { areaLeaveActionHandler } from '@engine/action/pipe/area-leave.acti
 import type { npcDeathActionHandler } from '@engine/action/pipe/npc-death.action';
 import type { objectInteractionActionHandler } from '@engine/action/pipe/object-interaction.action';
 import type { playerInitActionHandler } from '@engine/action/pipe/player-init.action';
-import { findItem, findNpc } from '@engine/config/config-handler';
+import { findItem, findNpc, objectId } from '@engine/config/config-handler';
 import type { Player } from '@engine/world/actor/player/player';
 import { isPlayer } from '@engine/world/actor/util';
 import { Position } from '@engine/world/position';
+import { schedule } from '@engine/world/task';
+import type { LandscapeObject } from '@runejs/filestore';
 
 /**
  * Bandos kill count (the operator's rules; the game's from live captures and the wiki, see the README): each Bandos
@@ -99,6 +101,27 @@ const eastOf = (player: Player, door: Door): boolean => (onWestEdge(door) ? play
 const through = (player: Player, door: Door): Position =>
     new Position(eastOf(player, door) ? door.x - 1 : onWestEdge(door) ? door.x : door.x + 1, door.y, door.level);
 
+/**
+ * Graardor's door swings as the player goes through (captured, in the tsps server's notes; GWD-RESEARCH.md): the open
+ * door (26506, filling its tile, turned as the closed one) and its swung leaf (26507, a wall on the same tile, turned
+ * once more) stand in its place for two ticks, then the closed door is back.
+ */
+const OPEN_DOOR = 'gwd:object_26506';
+const SWUNG_LEAF = 'gwd:object_26507';
+const DOOR_OPEN_TICKS = 2;
+const swingOpen = (player: Player, door: LandscapeObject): void => {
+    const open = objectId(OPEN_DOOR);
+    const leaf = objectId(SWUNG_LEAF);
+    if (open === undefined || leaf === undefined) {
+        return;
+    }
+    const instance = player.instance;
+    const swung: LandscapeObject = { ...door, objectId: leaf, type: 0, orientation: (door.orientation + 1) % 4 };
+    void instance.replaceGameObject({ ...door, objectId: open }, door, DOOR_OPEN_TICKS);
+    instance.spawnGameObject(swung);
+    void schedule(DOOR_OPEN_TICKS).then(() => instance.despawnGameObject(swung));
+};
+
 /** Graardor's room is east of his door. */
 const bossDoor: objectInteractionActionHandler = ({ player, object }) => {
     const goingIn = !eastOf(player, object);
@@ -113,21 +136,35 @@ const bossDoor: objectInteractionActionHandler = ({ player, object }) => {
         showKillCount(player);
         player.sendMessage(`The door devours the life-force of ${ENTRY_COST} followers of Bandos that you have slain.`);
     }
+    swingOpen(player, object);
     player.teleport(through(player, object));
 };
 
-/** The stronghold is west of its door; the main cavern, where the rope comes down, east. */
-const strongholdDoor: objectInteractionActionHandler = ({ player, object }) => {
+/**
+ * The stronghold is west of its door; the main cavern, where the rope comes down, east. Going in takes a hammer and 70
+ * Strength, not boosted (the wiki's Big door, Bandos' Stronghold). Captured (the tsps server's notes; GWD-RESEARCH.md):
+ * the player swings the hammer at the gong and, three ticks later, the gong rings (71) and they step through, held
+ * meanwhile. The swing itself (7214, godwars_hammer_gong_hammer) is not in the build we import: needs a source
+ * (plans/server/review/combat-gwd.md, row 3). The refusal line is unsourced too (row 4).
+ */
+const GONG_STRENGTH = 70;
+const GONG_TICKS = 3;
+const strongholdDoor: objectInteractionActionHandler = async ({ player, object }) => {
     const goingIn = eastOf(player, object);
-    if (goingIn && (!player.inventory.has(HAMMER) || player.skills.strength.level < 70)) {
+    if (!goingIn) {
+        player.teleport(through(player, object));
+        return;
+    }
+    if (!player.inventory.has(HAMMER) || player.skills.strength.levelForExp < GONG_STRENGTH) {
         player.sendMessage('You need a hammer and 70 Strength to bang this door open.');
         return;
     }
-    // Live, the gong rings three ticks after the hammer's swing (7214, later than the build we import): the ring and
-    // the step, at once
-    if (goingIn) {
-        player.playSound(GONG_SOUND, 1, 0);
+    try {
+        await player.delayManager.applyDelay(GONG_TICKS);
+    } catch {
+        return;
     }
+    player.playSound(GONG_SOUND, 1, 0);
     player.teleport(through(player, object));
 };
 

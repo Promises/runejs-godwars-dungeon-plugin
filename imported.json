@@ -45,7 +45,9 @@
         ],
         "objects": [
             26417,
-            26418
+            26418,
+            26506,
+            26507
         ],
         "sequences": {
             "general_graardor_attack": 7018,
@@ -303,6 +305,8 @@
             "gwd:ice_bridge": 26518,
             "gwd:hole": 26417,
             "gwd:hole_2": 26418,
+            "gwd:object_26506": 26506,
+            "gwd:object_26507": 26507,
             "gwd:rope_3": 26369,
             "gwd:rope_4": 26374,
             "gwd:rock": 26373,
@@ -671,6 +675,7 @@
             18405
         ],
         "models": [
+            596,
             1095,
             1105,
             1112,
@@ -892,6 +897,12 @@
             27
         ],
         "objects:hole_2": [
+            27
+        ],
+        "objects:object_26506": [
+            27
+        ],
+        "objects:object_26507": [
             27
         ]
     }
