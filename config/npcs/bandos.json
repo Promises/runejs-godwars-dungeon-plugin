@@ -431,6 +431,7 @@
                     "max_hit": 15,
                     "animation": "gwd:sergeant_steelwill_attack",
                     "sound": "gwd:godwars_bandos_magic_cast",
+                    "sound_radius": 10,
                     "projectile": {
                         "launch": "gwd:sergeant_steelwill_launch",
                         "travel": "gwd:sergeant_steelwill_projectile",
@@ -446,7 +447,8 @@
                         }
                     },
                     "miss_sound": 227,
-                    "impact_sound": "gwd:godwars_bandos_magic_impact"
+                    "impact_sound": "gwd:godwars_bandos_magic_impact",
+                    "impact_sound_radius": 10
                 }
             ],
             "aggression_radius": 15,
@@ -511,6 +513,7 @@
                     "attack_range": 10,
                     "animation": "gwd:sergeant_grimspike_attack",
                     "sound": "gwd:godwars_axe_throw",
+                    "sound_radius": 10,
                     "projectile": {
                         "launch": "gwd:sergeant_grimspike_launch",
                         "travel": "gwd:sergeant_grimspike_projectile",
@@ -885,6 +888,7 @@
                     "attack_range": 7,
                     "animation": "gwd:spiritual_ranger_attack",
                     "sound": "gwd:godwars_axe_throw",
+                    "sound_radius": 10,
                     "projectile": {
                         "travel": "gwd:spiritual_ranger_projectile",
                         "profile": {
