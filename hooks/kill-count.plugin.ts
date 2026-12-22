@@ -85,7 +85,7 @@ const loggedIn: playerInitActionHandler = ({ player }) => {
 
 const leave: areaLeaveActionHandler = ({ player }) => {
 	setKillCount(player, 0);
-	player.interfaceState.closeScreenOverlayWidget();
+	player.interfaceState.closeScreenOverlayWidget(OVERLAY);
 };
 
 const followerDied: npcDeathActionHandler = ({ npc, killer }) => {
