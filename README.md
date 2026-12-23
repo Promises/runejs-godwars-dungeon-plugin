@@ -43,8 +43,9 @@ What is ours, not the import's:
 Projectiles: every shooter launches from its centre (`projectile_origin`), and each projectile flies with the
 profile the captures show (heights, start cycle, end cycle per tile, slope, start distance; Graardor's slope drawn
 from 8 to 23 per rock, as live), its launch graphic at the captured height and delay. The hit lands in the flight's
-whole ticks, so Graardor's rock hurts two ticks after the throw at an adjacent target, as captured; for farther
-ones floor(end / 30) is inference, no capture measured it.
+whole ticks, so Graardor's rock hurts two ticks after the throw at an adjacent target, as captured (62 rocks, ending at
+cycle 70); for farther ones floor(end / 30) is inference, no capture measured it. The end cycle is counted from
+Graardor's edge nearest the target (65 and 5 a tile), as the server counts it for every big monster.
 
 Sounds, as captured. OSRS's old sound ids are the 435's: the captured sounds the 435 cache holds byte for byte play
 by id (the goblins' attack 469 for Strongstack, the hobgoblin and the goblins; the sergeants' death 471; the ogre's
