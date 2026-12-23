@@ -88,10 +88,12 @@ const leave: areaLeaveActionHandler = ({ player }) => {
 	player.interfaceState.closeScreenOverlayWidget(OVERLAY);
 };
 
+/** A follower counts as it is gone: one that was still falling as its killer left the dungeon counts for no one. */
 const followerDied: npcDeathActionHandler = ({ npc, killer }) => {
 	if (
 		!killer ||
 		!isPlayer(killer) ||
+		!inDungeon(killer.position) ||
 		!(BOSSES.has(npc.key) || findNpc(npc.key)?.metadata?.bandos_follower)
 	) {
 		return;
