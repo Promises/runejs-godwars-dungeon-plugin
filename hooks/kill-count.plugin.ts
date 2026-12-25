@@ -35,10 +35,9 @@ const HAMMER = findItem("rs:hammer")!.gameId;
 /** The gong the stronghold's door is banged on: sound 71, the same in the 435 cache as in OSRS. */
 const GONG_SOUND = 71;
 const ENTRY_COST = 40;
-/** The walkable overlay with a line of text: Barrows' kill count, its six brothers' heads hidden. */
+/** The walkable overlay with a line of text: Barrows' kill count. Its six brothers' heads are empty until Barrows fills one in. */
 const OVERLAY = 24;
 const OVERLAY_TEXT = 0;
-const OVERLAY_HEADS = [1, 2, 3, 4, 5, 6];
 
 // Saved with the player: a logout inside the dungeon keeps it
 const killCount = (player: Player): number =>
