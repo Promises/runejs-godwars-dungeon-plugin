@@ -9,6 +9,15 @@ How the fights go comes from live OSRS packet captures in rsprox.net's database 
 Grid Master, 1463 from an ordinary world; decoded 2026-12-17), with the OSRS wiki and other open-source servers where
 no capture shows it. The config and hooks follow them, except as noted below.
 
+How soon they fall, by the last blow and not by who they are (all but one of these deaths are from special worlds):
+
+- Graardor: a tick after a plain sword's blow, 12 of 15; the other three had a second hit in the killing tick, behind the blow. With OSRS's
+  Voidwaker special he falls in the blow's own tick, 61 of 61. His sergeants: a tick after, 33 of 37. So the server's common rule holds
+  for him, and he has no `falls_after`.
+- Of the other three generals the recordings do not tell, should they be built: Zilyana's 68 and K'ril's 62 falls in the blow's own tick
+  are the Voidwaker's special, and all 80 of Kree'arra's a bow's in a League. By a plain sword there are three: Zilyana a tick after,
+  K'ril twice at once.
+
 What is ours, not the import's:
 
 - `config/npcs/bandos.json`, `config/items/bandos.json`: stats from the OSRS wiki's pages (the 2007 game), read

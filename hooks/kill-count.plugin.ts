@@ -67,9 +67,6 @@ const showKillCount = (player: Player): void => {
 
 const showOverlay = (player: Player): void => {
 	player.interfaceState.openScreenOverlayWidget(OVERLAY);
-	for (const head of OVERLAY_HEADS) {
-		player.outgoingPackets.toggleWidgetVisibility(OVERLAY, head, true);
-	}
 	showKillCount(player);
 };
 
