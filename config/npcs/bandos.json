@@ -1,7 +1,7 @@
 {
     "gwd:general_graardor": {
         "killable": true,
-        "respawn_time": 150,
+        "respawn_time": 300,
         "skills": {
             "hitpoints": 255,
             "attack": 280,
@@ -342,7 +342,7 @@
     },
     "gwd:sergeant_strongstack": {
         "killable": true,
-        "respawn_time": 150,
+        "respawn_time": 300,
         "skills": {
             "hitpoints": 128,
             "attack": 124,
@@ -396,7 +396,7 @@
     },
     "gwd:sergeant_steelwill": {
         "killable": true,
-        "respawn_time": 150,
+        "respawn_time": 300,
         "skills": {
             "hitpoints": 127,
             "attack": 80,
@@ -478,7 +478,7 @@
     },
     "gwd:sergeant_grimspike": {
         "killable": true,
-        "respawn_time": 150,
+        "respawn_time": 300,
         "skills": {
             "hitpoints": 146,
             "attack": 80,
@@ -557,7 +557,7 @@
     },
     "gwd:ogre": {
         "killable": true,
-        "respawn_time": 25,
+        "respawn_time": 50,
         "skills": {
             "hitpoints": 70,
             "attack": 46,
@@ -608,7 +608,7 @@
     },
     "gwd:jogre": {
         "killable": true,
-        "respawn_time": 25,
+        "respawn_time": 50,
         "skills": {
             "hitpoints": 70,
             "attack": 46,
@@ -656,7 +656,7 @@
     },
     "gwd:cyclops": {
         "killable": true,
-        "respawn_time": 25,
+        "respawn_time": 50,
         "skills": {
             "hitpoints": 110,
             "attack": 60,
@@ -704,7 +704,7 @@
     },
     "gwd:cyclops_2": {
         "killable": true,
-        "respawn_time": 25,
+        "respawn_time": 50,
         "skills": {
             "hitpoints": 110,
             "attack": 60,
@@ -752,7 +752,7 @@
     },
     "gwd:hobgoblin": {
         "killable": true,
-        "respawn_time": 25,
+        "respawn_time": 50,
         "skills": {
             "hitpoints": 52,
             "attack": 39,
@@ -803,7 +803,7 @@
     },
     "gwd:spiritual_warrior": {
         "killable": true,
-        "respawn_time": 30,
+        "respawn_time": 50,
         "skills": {
             "hitpoints": 131,
             "attack": 116,
@@ -852,7 +852,7 @@
     },
     "gwd:spiritual_ranger": {
         "killable": true,
-        "respawn_time": 30,
+        "respawn_time": 50,
         "skills": {
             "hitpoints": 131,
             "attack": 1,
@@ -926,7 +926,7 @@
     },
     "gwd:spiritual_mage": {
         "killable": true,
-        "respawn_time": 30,
+        "respawn_time": 50,
         "skills": {
             "hitpoints": 106,
             "attack": 1,
@@ -1000,7 +1000,7 @@
     },
     "gwd:ork": {
         "killable": true,
-        "respawn_time": 30,
+        "respawn_time": 50,
         "skills": {
             "hitpoints": 110,
             "attack": 100,
@@ -1052,7 +1052,7 @@
     },
     "gwd:ork_2": {
         "killable": true,
-        "respawn_time": 30,
+        "respawn_time": 50,
         "skills": {
             "hitpoints": 110,
             "attack": 100,
@@ -1104,7 +1104,7 @@
     },
     "gwd:ork_3": {
         "killable": true,
-        "respawn_time": 30,
+        "respawn_time": 50,
         "skills": {
             "hitpoints": 110,
             "attack": 100,
@@ -1156,7 +1156,7 @@
     },
     "gwd:ork_4": {
         "killable": true,
-        "respawn_time": 30,
+        "respawn_time": 50,
         "skills": {
             "hitpoints": 110,
             "attack": 100,
@@ -1208,7 +1208,7 @@
     },
     "gwd:goblin": {
         "killable": true,
-        "respawn_time": 60,
+        "respawn_time": 120,
         "skills": {
             "hitpoints": 18,
             "attack": 14,
@@ -1260,7 +1260,7 @@
     },
     "gwd:goblin_2": {
         "killable": true,
-        "respawn_time": 60,
+        "respawn_time": 120,
         "skills": {
             "hitpoints": 15,
             "attack": 12,
@@ -1312,7 +1312,7 @@
     },
     "gwd:goblin_3": {
         "killable": true,
-        "respawn_time": 60,
+        "respawn_time": 120,
         "skills": {
             "hitpoints": 15,
             "attack": 12,
@@ -1361,7 +1361,7 @@
     },
     "gwd:goblin_4": {
         "killable": true,
-        "respawn_time": 60,
+        "respawn_time": 120,
         "skills": {
             "hitpoints": 16,
             "attack": 16,
@@ -1413,7 +1413,7 @@
     },
     "gwd:goblin_5": {
         "killable": true,
-        "respawn_time": 60,
+        "respawn_time": 120,
         "skills": {
             "hitpoints": 13,
             "attack": 11,

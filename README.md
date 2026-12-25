@@ -46,8 +46,10 @@ What is ours, not the import's:
   player through at once.
 - Graardor and his sergeants go for anyone in his room (an aggression radius of 15, ours); the whole dungeon is
   multi-way (`config/combat-areas`), as in OSRS.
-- Respawns: Graardor 150 (wiki); followers 25, goblins 60, orks and spirituals 30 (inferred from the captures'
-  Grid Master timings, about a third of an ordinary world's); sergeants 150 on their own (ours), or with Graardor.
+- Respawns are written as an empty world's, as all of the server's: with 2,000 players on it halves them, and that is Old
+  School's pace. So twice the captures': followers 50 and goblins 120 (gone for 24 and 59 ticks in the ordinary world's), orks and
+  spirituals 50 (gone for 24, 19 of 21 times; it was 30 before, inferred), Graardor 300 (twice the wiki's); sergeants 300 on their own
+  (ours), or with Graardor.
 
 Projectiles: every shooter launches from its centre (`projectile_origin`), and each projectile flies with the
 profile the captures show (heights, start cycle, end cycle per tile, slope, start distance; Graardor's slope drawn
